@@ -1,0 +1,8 @@
+{
+  "note": "Former BFF seed rows (migration 0007, removed by 0008). They are not loaded in production.",
+  "rows": [
+    { "id": "p-kettle", "title": "Acme Electric Kettle 1.7 L", "sku": "SYN-ACME-01", "price_minor": 2800 },
+    { "id": "p-fan", "title": "Acme Desk Fan 25 cm", "sku": "SYN-ACME-07", "price_minor": 2400 },
+    { "id": "p-lamp", "title": "Acme LED Desk Lamp", "sku": "SYN-ACME-13", "price_minor": 3700 }
+  ]
+}

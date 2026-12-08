@@ -1,0 +1,152 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  rust:
+    runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgres://postgres:postgres@127.0.0.1:5432/postgres
+      UA_REQUIRE_WOFF2: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.99.1
+        with:
+          components: rustfmt, clippy
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - name: install node fixtures
+        run: pnpm install --frozen-lockfile
+      - name: install woff2 decoder
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends woff2
+      - name: fmt
+        run: cargo fmt --all --check
+      - name: clippy
+        run: cargo clippy --workspace --all-targets -- -D warnings
+      - name: test
+        run: cargo test --workspace --all-targets
+      - name: release gates
+        run: |
+          cargo test --release -p admin-core -p adapter-client --lib
+          cargo test --release -p site-rust --lib ua2b_overflow_and_boundary_crops_are_rejected
+          bash scripts/check-release-symbols.sh
+
+  typescript:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: tsc and eslint
+        run: pnpm --filter @ua/shell check && pnpm --filter @ua/shell lint && pnpm --filter @ua/site-node check && pnpm --filter @ua/protocol-types check
+      - name: unit tests
+        run: pnpm --filter @ua/shell test && pnpm --filter @ua/site-node test
+      - name: no Cyrillic outside the RU dictionary
+        run: node scripts/check-cyrillic.mjs
+      - name: editor license gate
+        run: node scripts/check-editor-licenses.mjs --self-test && node scripts/check-editor-licenses.mjs
+      - name: bundle budget
+        run: pnpm --filter @ua/shell build && pnpm --filter @ua/shell test:bundle
+
+  conformance:
+    runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgres://postgres:postgres@127.0.0.1:5432/postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.99.1
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: both fixtures
+        run: cargo test -p conformance --test suite -- --test-threads=1
+
+  browser:
+    runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgres://postgres:postgres@127.0.0.1:5432/postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.99.1
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm --filter @ua/shell build
+      - run: cargo build -p admin-bff --bin admin-bff --bin ua-staff-bootstrap
+      - run: cargo build -p admin-media-sanitizer --bin admin-media-sanitizer
+      - run: cargo build -p site-rust --bin site-fixture
+      - name: browser cookie csrf and lazy chunk
+        run: node scripts/ui-evidence.mjs
+      - name: browser media upload derive crop archive and lazy chunk
+        run: node scripts/media-evidence.mjs
+      - name: browser document validate publish and media in use
+        run: node scripts/document-evidence.mjs
+      - name: browser lexical editor autosave conflict and paste
+        run: node scripts/editor-evidence.mjs
+      - name: browser moderation queue and signal refusal
+        run: node scripts/moderation-evidence.mjs
+      - name: browser staff authentication
+        run: node scripts/staff-auth-evidence.mjs
+      - name: shell audit retry reuses the idempotency key
+        run: node scripts/audit-retry.mjs

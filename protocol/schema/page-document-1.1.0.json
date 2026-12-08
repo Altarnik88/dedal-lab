@@ -1,0 +1,16 @@
+{
+  "$id": "https://ua.invalid/schema/page-document-1.1.0.json",
+  "title": "Page document (lenient response)",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["id", "title", "slug", "body", "status", "revision"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "title": { "type": "string" },
+    "slug": { "type": "string" },
+    "body": { "type": "string" },
+    "summary": { "type": "string" },
+    "status": { "type": "string", "enum": ["draft", "published", "archived"] },
+    "revision": { "type": "integer", "minimum": 1 }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$id": "https://ua.invalid/schema/catalog-list-item-1.6.0.json",
+  "title": "CatalogListItem",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["sku", "name", "gas", "condition", "price", "revision", "poster_stale", "drift"],
+  "properties": {
+    "sku": { "type": "string" },
+    "name": { "type": "string" },
+    "gas": { "type": "string" },
+    "condition": { "type": "string" },
+    "price": { "type": "integer" },
+    "revision": { "type": "integer" },
+    "poster_stale": { "type": "boolean" },
+    "drift": { "type": "boolean" },
+    "has_draft": { "type": "boolean" }
+  }
+}

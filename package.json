@@ -1,0 +1,15 @@
+{
+  "name": "universal-site-admin",
+  "private": true,
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "playwright": "1.49.1"
+  },
+  "scripts": {
+    "check": "pnpm -r --if-present check",
+    "test": "pnpm -r --if-present test",
+    "build": "pnpm --filter @ua/shell build",
+    "check:i18n": "node scripts/check-cyrillic.mjs"
+  },
+  "packageManager": "pnpm@10.34.6"
+}

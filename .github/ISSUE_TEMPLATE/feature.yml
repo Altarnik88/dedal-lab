@@ -1,0 +1,37 @@
+name: Feature request
+description: Suggest a change or an addition
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the Planned rows in the README feature table and the open issues first.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What you are trying to do, and what stops you today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: What you would add or change. If it touches the adapter protocol, name the routes or fields.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you tried
+  - type: dropdown
+    id: contribute
+    attributes:
+      label: Can you work on it
+      options:
+        - "Yes, I can open a pull request"
+        - "Yes, with guidance"
+        - "No"
+    validations:
+      required: true

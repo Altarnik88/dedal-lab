@@ -1,0 +1,19 @@
+{
+  "$id": "https://ua.invalid/schema/font-file-1.7.0.json",
+  "title": "FontFile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "font_id", "weight", "style", "unicode_range", "bytes", "sha256", "original_format"],
+  "properties": {
+    "id": { "type": "string" },
+    "font_id": { "type": "string" },
+    "weight": { "type": "integer" },
+    "style": { "type": "string" },
+    "unicode_range": { "type": "string" },
+    "media_id": { "type": "string" },
+    "bytes": { "type": "integer" },
+    "bytes_before": { "type": "integer" },
+    "sha256": { "type": "string" },
+    "original_format": { "type": "string" }
+  }
+}

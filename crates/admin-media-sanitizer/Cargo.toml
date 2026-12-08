@@ -1,0 +1,30 @@
+[package]
+name = "admin-media-sanitizer"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[features]
+default = ["probes"]
+probes = []
+
+[dependencies]
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp", "gif"] }
+libc = "0.2"
+thiserror.workspace = true
+
+[[bin]]
+name = "admin-media-sanitizer"
+path = "src/main.rs"
+
+[[bin]]
+name = "admin-media-sanitizer-probe"
+path = "src/bin/probe.rs"
+required-features = ["probes"]
+
+[lints.rust]
+unsafe_code = "deny"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }

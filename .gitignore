@@ -1,0 +1,13 @@
+/target
+**/*.rs.bk
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+playwright-report/
+test-results/
+/tmp/
+*.log
+.DS_Store
+fixtures/site-node/storage/artifacts/

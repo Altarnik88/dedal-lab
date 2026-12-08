@@ -1,0 +1,28 @@
+{
+  "$id": "https://ua.invalid/schema/catalog-draft-1.6.0.json",
+  "title": "CatalogDraftWrite",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["base_revision", "fields"],
+  "properties": {
+    "base_revision": { "type": "integer" },
+    "fields": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/edit" }
+    },
+    "step_up_at": { "type": "integer" }
+  },
+  "$defs": {
+    "edit": {
+      "title": "CatalogFieldEdit",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value"],
+      "properties": {
+        "value": {},
+        "source": { "type": "string" },
+        "unlock_reason": { "type": "string" }
+      }
+    }
+  }
+}

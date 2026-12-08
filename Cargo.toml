@@ -1,0 +1,71 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/adapter-protocol",
+  "crates/adapter-client",
+  "crates/admin-core",
+  "crates/admin-bff",
+  "crates/site-rust",
+  "crates/conformance",
+  "crates/admin-media-sanitizer",
+  "crates/admin-font-intake",
+]
+
+[workspace.package]
+edition = "2021"
+publish = false
+version = "0.1.0"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+axum = { version = "0.8", features = ["macros"] }
+bytes = "1"
+hex = "0.4"
+hmac = "0.12"
+http-body-util = "0.1"
+hyper = { version = "1", features = ["client", "http1", "server"] }
+hyper-util = { version = "0.1", features = ["tokio"] }
+jsonschema = { version = "0.61", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha1 = "0.10"
+sha2 = "0.10"
+sqlx = { version = "0.9", default-features = false, features = ["runtime-tokio", "postgres", "json", "migrate", "derive", "macros"] }
+aes-gcm = "0.10"
+argon2 = { version = "0.5", features = ["password-hash"] }
+qrcode = { version = "0.14", default-features = false, features = ["svg"] }
+rand = "0.8"
+webauthn-rs = "0.5"
+subtle = "2"
+thiserror = "2.0"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "time", "io-util", "sync", "process", "fs"] }
+tower-http = { version = "0.6", features = ["fs", "limit", "trace"] }
+tracing = "0.1"
+uuid = { version = "1", features = ["v4", "serde"] }
+unicode-normalization = "0.1"
+unicode-properties = { version = "0.1.5", default-features = false, features = ["general-category"] }
+url = "2"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+
+# Debug stands (R8 c-5): the pure-Rust brotli at quality 11 is ~10x slower unoptimised, so a 1.5 MB
+# font took 15-34 s in the debug font intake. Optimise the intake and these dependencies only; the
+# output is byte-identical and debug assertions (the 30 s debug CPU limit) stay on. 14.7 s -> 1.9 s.
+[profile.dev.package.brotli]
+opt-level = 3
+[profile.dev.package.brotli-decompressor]
+opt-level = 3
+[profile.dev.package.alloc-no-stdlib]
+opt-level = 3
+[profile.dev.package.alloc-stdlib]
+opt-level = 3
+[profile.dev.package.admin-font-intake]
+opt-level = 3
+[profile.dev.package.miniz_oxide]
+opt-level = 3
+[profile.dev.package.sha2]
+opt-level = 3

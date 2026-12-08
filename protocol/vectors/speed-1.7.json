@@ -1,0 +1,38 @@
+{
+  "protocol": "1.7.0",
+  "formula": "round_half_up(kb * 8 / 1.6 / 1000, 1)",
+  "bytes_per_kb": 1024,
+  "bits_per_mbit": 1000000,
+  "link_mbit_s": 1.6,
+  "note": "649 * 8 / 1.6 = 3245, shown as 3.2 s. File lengths use 1 KB = 1024 bytes. The link uses 1 Mbit = 10^6 bits and decimal kilobytes in the time shorthand, which is what makes 649 KB equal 3.2 s.",
+  "demo_card": {
+    "name": "Demo product page (synthetic)",
+    "viewport": 390,
+    "measured": "2026-11-21",
+    "scripts_kb": 190,
+    "fonts_kb": 188,
+    "images_kb": 172,
+    "css_kb": 57,
+    "document_kb": 28,
+    "data_kb": 13,
+    "total_kb": 649,
+    "estimate_s": 3.2,
+    "estimate_tenths": 32,
+    "budget_kb": 500,
+    "over_kb": 149
+  },
+  "default_budget": {
+    "page_kb": 500,
+    "font_kb": 200,
+    "css_kb": 60,
+    "lcp_ms": 2500,
+    "good_kb": 350,
+    "heavy_kb": 700
+  },
+  "zones": {
+    "good": "total_kb <= good_kb",
+    "heavy": "good_kb < total_kb <= heavy_kb",
+    "over": "total_kb > heavy_kb",
+    "why": "350 KB is about 1.8 s on 1.6 Mbit/s. 700 KB is 3.5 s. The approved gauge keeps the 649 KB demo card in the middle band. page_kb 500 stays the publish line."
+  }
+}

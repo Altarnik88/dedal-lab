@@ -1,0 +1,18 @@
+Dedal Lab
+Copyright 2026 Altarnik88 and contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product bundles third-party components under their own licenses:
+
+- Fonts in packages/shell/public/fonts/ (Manrope, Unbounded, IBM Plex Mono,
+  JetBrains Mono) are licensed under the SIL Open Font License 1.1.
+  License texts: packages/shell/public/fonts/licenses/.
+- Font test fixtures in crates/admin-font-intake/tests/fixtures/ are licensed
+  under the SIL Open Font License 1.1 (see the NOTICE file in that folder).
+- The Rust crate webauthn-rs and its companion crates are licensed under the
+  Mozilla Public License 2.0 and are used unmodified as dependencies.
+
+Rust and npm dependencies are not vendored in this repository. Their licenses
+are checked with `cargo deny check licenses` (deny.toml) and
+`node scripts/check-editor-licenses.mjs`.

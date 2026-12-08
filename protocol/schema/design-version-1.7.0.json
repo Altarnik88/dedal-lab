@@ -1,0 +1,15 @@
+{
+  "$id": "https://ua.invalid/schema/design-version-1.7.0.json",
+  "title": "DesignVersion",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "number", "status"],
+  "properties": {
+    "id": { "type": "string" },
+    "number": { "type": "integer" },
+    "status": { "type": "string" },
+    "parent_id": { "type": "string" },
+    "published_at": { "type": "string" },
+    "published_by": { "type": "string" }
+  }
+}

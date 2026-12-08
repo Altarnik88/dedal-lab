@@ -1,0 +1,20 @@
+{
+  "$id": "https://ua.invalid/schema/catalog-field-1.6.0.json",
+  "title": "CatalogField",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["field", "label", "kind", "value_type", "tech", "poster_bound", "price", "numeric_for_drawing"],
+  "properties": {
+    "field": { "type": "string" },
+    "label": { "type": "string" },
+    "labels": { "type": "object", "additionalProperties": { "type": "string" } },
+    "label_ru": { "type": "string" },
+    "kind": { "type": "string" },
+    "value_type": { "type": "string" },
+    "unit": { "type": "string" },
+    "tech": { "type": "boolean" },
+    "poster_bound": { "type": "boolean" },
+    "price": { "type": "boolean" },
+    "numeric_for_drawing": { "type": "boolean" }
+  }
+}

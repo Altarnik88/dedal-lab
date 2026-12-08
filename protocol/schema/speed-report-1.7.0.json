@@ -1,0 +1,24 @@
+{
+  "$id": "https://ua.invalid/schema/speed-report-1.7.0.json",
+  "title": "SpeedReport",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["scripts_kb", "fonts_kb", "images_kb", "css_kb", "document_kb", "data_kb", "total_kb", "estimate_tenths", "budget_kb", "over_kb"],
+  "properties": {
+    "scripts_kb": { "type": "integer" },
+    "fonts_kb": { "type": "integer" },
+    "images_kb": { "type": "integer" },
+    "css_kb": { "type": "integer" },
+    "document_kb": { "type": "integer" },
+    "data_kb": { "type": "integer" },
+    "total_kb": { "type": "integer" },
+    "estimate_tenths": { "type": "integer" },
+    "budget_kb": { "type": "integer" },
+    "over_kb": { "type": "integer" },
+    "hint": { "type": "string" },
+    "zone": { "enum": ["good", "heavy", "over"] },
+    "price_amount": { "type": "integer" },
+    "standard": { "type": "string" },
+    "name": { "type": "string" }
+  }
+}

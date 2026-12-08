@@ -1,0 +1,11 @@
+{
+  "$id": "https://ua.invalid/schema/catalog-publication-1.6.0.json",
+  "title": "CatalogPublicationWrite",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["draft_ids"],
+  "properties": {
+    "draft_ids": { "type": "array", "items": { "type": "string" } },
+    "step_up_at": { "type": "integer" }
+  }
+}

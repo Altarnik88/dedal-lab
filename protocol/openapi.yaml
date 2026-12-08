@@ -1,0 +1,279 @@
+openapi: 3.1.0
+info:
+  title: Universal site admin adapter
+  version: 1.7.0
+  description: >
+    Versioned adapter protocol. JSON Schema files under protocol/schema are the
+    source for generated Rust and TypeScript types. Request bodies are closed.
+    Manifests and page documents ignore unknown fields. Signing proves possession
+    of the configured BFF key, not an independent identity.
+paths:
+  /.well-known/admin-adapter:
+    get:
+      operationId: getManifest
+      responses:
+        "200":
+          description: Capability manifest
+          content:
+            application/json:
+              schema:
+                $ref: "./schema/manifest-1.1.0.json"
+  /v1/pages:
+    get:
+      operationId: listPages
+      responses:
+        "200":
+          description: Pages
+    post:
+      operationId: createDraft
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "./schema/page-write-1.1.0.json"
+      responses:
+        "201":
+          description: Created draft
+        "422":
+          description: Invalid payload
+  /v1/catalog/fields:
+    get:
+      operationId: listCatalogFields
+      responses:
+        "200":
+          description: Field registry
+  /v1/catalog/items:
+    get:
+      operationId: listCatalogItems
+      responses:
+        "200":
+          description: Catalog list without the full card
+  /v1/catalog/items/{sku}:
+    get:
+      operationId: getCatalogItem
+      responses:
+        "200":
+          description: Card, field state, revision, and open draft
+  /v1/catalog/items/{sku}/draft:
+    put:
+      operationId: putCatalogDraft
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "./schema/catalog-draft-1.6.0.json"
+      responses:
+        "200":
+          description: Draft saved
+        "409":
+          description: stale_revision or locked
+        "422":
+          description: source_required or invalid payload
+  /v1/catalog/drafts/{id}/preview:
+    get:
+      operationId: previewCatalogDraft
+      responses:
+        "200":
+          description: Before and after
+          content:
+            application/json:
+              schema:
+                $ref: "./schema/catalog-preview-1.6.0.json"
+  /v1/catalog/drafts/{id}:
+    delete:
+      operationId: deleteCatalogDraft
+      responses:
+        "200":
+          description: Draft discarded
+  /v1/catalog/publications:
+    get:
+      operationId: listCatalogPublications
+      responses:
+        "200":
+          description: Publication statuses
+    post:
+      operationId: createCatalogPublication
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "./schema/catalog-publication-1.6.0.json"
+      responses:
+        "202":
+          description: Publication queued
+        "401":
+          description: reauth_required
+        "409":
+          description: busy
+  /v1/catalog/publications/{id}:
+    get:
+      operationId: getCatalogPublication
+      responses:
+        "200":
+          description: Publication status
+  /v1/catalog/publications/{id}/rollback:
+    post:
+      operationId: rollbackCatalogPublication
+      responses:
+        "202":
+          description: Rollback queued
+        "401":
+          description: reauth_required
+  /v1/catalog/changes:
+    get:
+      operationId: listCatalogChanges
+      responses:
+        "200":
+          description: Change journal, or markdown when format=md
+  /v1/catalog/drift:
+    get:
+      operationId: getCatalogDrift
+      responses:
+        "200":
+          description: Storefront drift
+  /v1/design/draft:
+    get:
+      operationId: getDesignDraft
+      responses:
+        "200":
+          description: Draft design system and tokens
+  /v1/design/draft/tokens:
+    put:
+      operationId: putDesignToken
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "./schema/design-token-1.7.0.json"
+      responses:
+        "200":
+          description: Updated draft
+        "422":
+          description: Contrast or name rejected
+    post:
+      operationId: postDesignToken
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "./schema/design-token-1.7.0.json"
+      responses:
+        "200":
+          description: Token added
+    delete:
+      operationId: deleteDesignToken
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      responses:
+        "200":
+          description: Token removed
+        "409":
+          description: Token is used by a template
+  /v1/design/publications:
+    post:
+      operationId: publishDesign
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      responses:
+        "200":
+          description: Published design system
+        "401":
+          description: reauth_required
+  /v1/fonts:
+    get:
+      operationId: listFonts
+      responses:
+        "200":
+          description: Builtin and uploaded families
+    post:
+      operationId: createFont
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "./schema/font-file-1.7.0.json"
+      responses:
+        "200":
+          description: Stored woff2
+        "415":
+          description: Not a font
+        "413":
+          description: Larger than 5 MB
+  /v1/templates:
+    get:
+      operationId: listTemplates
+      responses:
+        "200":
+          description: Template gallery
+  /v1/templates/{id}:
+    get:
+      operationId: getTemplate
+      responses:
+        "200":
+          description: One template and its speed report
+  /v1/templates/{id}/publications:
+    post:
+      operationId: publishTemplate
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      responses:
+        "200":
+          description: Published, or a notice when the template is over budget
+        "401":
+          description: reauth_required
+  /v1/templates/{id}/copies:
+    post:
+      operationId: copyTemplate
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      responses:
+        "200":
+          description: Draft copy
+  /v1/speed/budget:
+    get:
+      operationId: getSpeedBudget
+      responses:
+        "200":
+          description: Speed budget
+          content:
+            application/json:
+              schema:
+                $ref: "./schema/speed-budget-1.7.0.json"
+    put:
+      operationId: putSpeedBudget
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "./schema/speed-budget-1.7.0.json"
+      responses:
+        "200":
+          description: Updated budget
+components:
+  parameters:
+    IdempotencyKey:
+      name: Idempotency-Key
+      in: header
+      required: true
+      schema:
+        type: string
+  headers:
+    Signature:
+      description: HMAC-SHA256 over the ua-sig-v1 canonical string. Lifetime at most 60 seconds.

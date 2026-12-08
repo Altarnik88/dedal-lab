@@ -1,0 +1,9 @@
+{
+  "name": "@ua/protocol-types",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "check": "node ../../scripts/generate-ts.mjs --check"
+  }
+}

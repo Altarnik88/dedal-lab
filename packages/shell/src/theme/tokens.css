@@ -1,0 +1,299 @@
+/* Default theme for the admin shell: paper, ink and one accent (brass by default).
+   Every value is a token; components read only var(--ua-*).
+   To brand the admin, override --ua-accent (one colour) in your own stylesheet or via the store config;
+   theme.ts derives the text colour on the accent and the accent rings from it.
+   Light values live in the first :root block; :root[data-theme="dark"] overrides only the semantic tokens. */
+:root {
+  --ua-tone-1: #5B7FA6;
+  --ua-tone-2: #7A8A99;
+  --ua-tone-3: #4F5D6B;
+  --ua-tone-4: #6B7F73;
+  --ua-tone-5: #8C7A6B;
+  --ua-tone-6: #7D6B8C;
+  --ua-tone-7: #A0705A;
+  --ua-tone-8: #5E6B5E;
+  --ua-tone-0: #666666;
+
+  --ua-white: #FFFFFF;
+  --ua-plate: #EFEFEF;
+  --ua-paper: #F5F2EB;
+  --ua-gallery: #EFEFEF;
+  --ua-compare-canvas: #F4F3EF;
+  --ua-compare-card: #F8F7F3;
+  --ua-black: #000000;
+  --ua-hero: #0B0D10;
+  --ua-statement: #0F1216;
+  --ua-charcoal: #1C1C1C;
+  --ua-ticker: #111111;
+
+  --ua-ink: #141413;
+  --ua-ink-body: #1F1F1F;
+  --ua-ink-strong: #111111;
+  --ua-ink-title: #1C1C1C;
+  --ua-ink-desc: #2B2B2B;
+  --ua-text-2: #555555;
+  --ua-muted: #666666;
+  --ua-faint: #949494;
+  --ua-on-dark: #FFFFFF;
+  --ua-on-dark-82: rgba(255, 255, 255, 0.82);
+  --ua-on-dark-65: rgba(255, 255, 255, 0.65);
+  --ua-on-dark-55: rgba(255, 255, 255, 0.55);
+  --ua-ok-on-dark: #6FCF97;
+  --ua-err-on-dark: #FF8A80;
+
+  --ua-accent: #C89B3C;
+  --ua-accent-55: rgba(200, 155, 60, 0.55);
+  --ua-accent-45: rgba(200, 155, 60, 0.45);
+  --ua-accent-light: #D9B66A;
+  --ua-accent-hover-on-photo: #F3E6C8;
+  --ua-accent-field-focus: #FAF6EC;
+  /* derived from --ua-accent by theme.ts (applyAccent); these are the brass values */
+  --ua-on-accent: #141413;
+  --ua-accent-ring-light: #141413;
+  --ua-accent-ring-dark: #C89B3C;
+  --ua-accent-rim-light: #C89B3C;
+  --ua-accent-rim-dark: #C89B3C;
+
+  --ua-line: #D8D8D8;
+  --ua-line-card: #CFCFCF;
+  --ua-line-warm: #CFCBC0;
+  --ua-line-input-cart: #C8C8C8;
+  --ua-line-toolbar: #E2E0DA;
+  --ua-line-rail: #DFDFDF;
+  --ua-line-gallery: #D8D8D8;
+  --ua-line-figure: rgba(20, 20, 19, 0.12);
+  --ua-line-strong: #141413;
+  --ua-line-footer: #262626;
+  --ua-line-consent: #2A2A27;
+  --ua-line-on-dark: rgba(255, 255, 255, 0.16);
+
+  --ua-focus: #141413;
+  --ua-focus-ring: 2px solid var(--ua-focus);
+  --ua-focus-offset: 3px;
+  --ua-input-focus-border: #141413;
+  --ua-selection-bg: #C89B3C;
+  --ua-selection-fg: #141413;
+  --ua-disabled-bg: #EFEFEF;
+  --ua-disabled-border: #D8D8D8;
+  --ua-disabled-fg: #666666;
+  --ua-error-fg: #141413;
+  --ua-error-weight: 650;
+
+  --ua-ok-declared: #1F5E3B;
+  --ua-err-declared: #9E2A2B;
+  --ua-success-muted: #3D6B5A;
+
+  --ua-scrim-drawer: rgba(0, 0, 0, 0.9);
+  --ua-scrim-cart: rgba(254, 254, 254, 0.65);
+  --ua-scrim-sheet: rgba(15, 17, 20, 0.52);
+  --ua-scrim-blur: blur(2px);
+  --ua-header-on-hero: linear-gradient(rgba(11, 13, 16, 0.82) 0%, rgba(11, 13, 16, 0.38) 68%, rgba(11, 13, 16, 0) 100%);
+  --ua-hero-scrim: linear-gradient(rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0.2) 45%, rgba(0, 0, 0, 0.82) 100%);
+  --ua-toolbar-bg: rgba(255, 255, 255, 0.97);
+  --ua-outline-light-bg: rgba(20, 20, 19, 0.28);
+
+  --ua-font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ua-font-mono: 'IBM Plex Mono', monospace;
+  --ua-font-counter: 'JetBrains Mono', ui-monospace, monospace;
+
+  --ua-fs-body: 16px;   --ua-lh-body: 24px;
+  --ua-fs-lead: 15px;   --ua-lh-lead: 24px;
+  --ua-fs-small: 13px;  --ua-lh-small: 19.5px;
+  --ua-fs-xs: 12px;     --ua-lh-xs: 18px;
+  --ua-fs-2xs: 11px;    --ua-lh-2xs: 16.5px;
+
+  --ua-fs-hero: 42px;   --ua-lh-hero: 1.18;
+  --ua-fs-h1: 38px;     --ua-lh-h1: 1.5;
+  --ua-fs-h1-product: 48px; --ua-lh-h1-product: 0.94;
+  --ua-fs-h1-account: 32px; --ua-lh-h1-account: 1.5;
+  --ua-fs-section: 20px; --ua-lh-section: 28px;
+  --ua-fs-card-title: 17px; --ua-lh-card-title: 1.28;
+  --ua-fs-empty-title: 20px; --ua-lh-empty-title: 30px;
+
+  --ua-track-caps: 0.125em;
+  --ua-track-nav: 0.14em;
+  --ua-track-title: 1.5px;
+  --ua-track-mono: 0.1em;
+
+  --ua-fw-regular: 400; --ua-fw-medium: 500; --ua-fw-semibold: 600;
+  --ua-fw-bold: 700; --ua-fw-label: 750; --ua-fw-black: 800;
+
+  --ua-fs-price-card: 17px;
+  --ua-fs-price-pdp: 38px;
+  --ua-fs-price-vat: 14px;
+
+  --ua-edge: 35px;
+  --ua-edge-tablet: 20px;
+  --ua-edge-mobile: 14px;
+  --ua-header-h: 76px;
+  --ua-header-h-mobile: 58px;
+  --ua-content-max: 1440px;
+  --ua-shell-max: 1370px;
+  --ua-form-max: 640px;
+  --ua-measure: 62ch;
+
+  --ua-space-1: 4px;  --ua-space-2: 6px;  --ua-space-3: 8px;  --ua-space-4: 10px;
+  --ua-space-5: 12px; --ua-space-6: 14px; --ua-space-7: 16px; --ua-space-8: 18px;
+  --ua-space-9: 20px; --ua-space-10: 24px; --ua-space-11: 28px; --ua-space-12: 32px;
+  --ua-space-13: 36px; --ua-space-14: 48px; --ua-space-15: 64px; --ua-space-16: 80px;
+  --ua-space-17: 84px; --ua-space-18: 96px;
+  /* Layout type steps (editor rules, crates/admin-bff/src/layout/compile.rs TYPE_SCALE). Large steps follow the page container. */
+  --ua-type-m1: 13px; --ua-lead-m1: 1.5;
+  --ua-type-0: 16px;  --ua-lead-0: 1.5;
+  --ua-type-1: 18px;  --ua-lead-1: 1.45;
+  --ua-type-2: 20px;  --ua-lead-2: 1.4;
+  --ua-type-3: 24px;  --ua-lead-3: 1.3;
+  --ua-type-4: clamp(24px, calc(20px + 1.2cqi), 30px); --ua-lead-4: 1.25;
+  --ua-type-5: clamp(28px, calc(22px + 1.8cqi), 38px); --ua-lead-5: 1.18;
+  --ua-type-6: clamp(32px, calc(24px + 2.6cqi), 48px); --ua-lead-6: 1.1;
+
+  --ua-section-y: 84px;
+  --ua-section-y-mobile: 64px;
+  --ua-statement-y: 96px;
+  --ua-footer-top: 80px;
+
+  --ua-grid-gap-row: 35px;  --ua-grid-gap-col: 12px;
+  --ua-grid-gap-row-t: 32px; --ua-grid-gap-col-t: 14px;
+  --ua-grid-gap-row-m: 14px; --ua-grid-gap-col-m: 10px;
+
+  --ua-drawer-catalog: 500px;
+  --ua-drawer-menu: 430px;
+  --ua-drawer-cart: 528px;
+  --ua-sheet-filter: 430px;
+
+  --ua-radius: 0px;
+  --ua-radius-badge: 2px;
+  --ua-radius-gallery: 4px;
+  --ua-radius-sheet-mobile: 16px 16px 0 0;
+  --ua-radius-round: 50%;
+
+  --ua-shadow-card-hover: 0 12px 28px rgba(20, 20, 19, 0.14);
+  --ua-shadow-circle: 0 2px 10px rgba(0, 0, 0, 0.08);
+  --ua-shadow-cart: 0 4px 40px rgba(31, 31, 31, 0.18);
+  --ua-shadow-sheet: 0 -12px 40px rgba(0, 0, 0, 0.24);
+  --ua-shadow-consent: 0 20px 48px rgba(0, 0, 0, 0.36);
+  --ua-shadow-pill-active: inset 0 -2px 0 #C89B3C;
+
+  --ua-ease-wipe: cubic-bezier(0.785, 0.135, 0.15, 0.86);
+  --ua-ease-nav: cubic-bezier(0.86, 0, 0.07, 1);
+  --ua-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ua-ease-cart: cubic-bezier(0.9, 0, 0.1, 1);
+  --ua-ease-footer: cubic-bezier(0.16, 1, 0.3, 1);
+  --ua-ease-zoom: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  --ua-dur-link: 160ms;
+  --ua-dur-fast: 200ms;
+  --ua-dur-ui: 250ms;
+  --ua-dur-card: 280ms;
+  --ua-dur-sheet: 240ms;
+  --ua-dur-cart: 300ms;
+  --ua-dur-tab-line: 380ms;
+  --ua-dur-wipe: 450ms;
+  --ua-dur-splash-out: 480ms;
+  --ua-dur-drawer: 600ms;
+  --ua-dur-gauge: 1400ms;
+  --ua-ease-gauge: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* semantic layer: components written for light and dark read these */
+  color-scheme: light;
+  --ua-bg: #FFFFFF;
+  --ua-surface: #EFEFEF;
+  --ua-canvas: #F5F2EB;
+  --ua-fg: #141413;
+  --ua-text: #1F1F1F;
+  --ua-text-muted: #555555;
+  --ua-text-faint: #666666;
+  --ua-title: #1C1C1C;
+  --ua-rule: #D8D8D8;
+  --ua-rule-strong: #141413;
+  --ua-rule-warm: #CFCBC0;
+  --ua-chrome: #141413;
+  --ua-on-chrome: #FFFFFF;
+  --ua-on-chrome-2: rgba(255, 255, 255, 0.65);
+  --ua-ok: #1F5E3B;
+  --ua-err: #9E2A2B;
+  --ua-inverse: #141413;
+  --ua-on-inverse: #FFFFFF;
+  --ua-on-hero: #FFFFFF;
+  --ua-on-hero-2: rgba(255, 255, 255, 0.65);
+  --ua-field: #FFFFFF;
+  --ua-field-focus: #FAF6EC;
+  --ua-wipe: #FFFFFF;
+  --ua-on-wipe: #141413;
+  --ua-scrim: rgba(254, 254, 254, 0.65);
+  --ua-accent-ring: var(--ua-accent-ring-light);
+  --ua-accent-rim: var(--ua-accent-rim-light);
+  --ua-touch: 44px;
+  --ua-bar-h: 60px;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ua-focus: #FFFFFF;
+  --ua-bg: #0B0D10;
+  --ua-surface: #1C1C1C;
+  --ua-canvas: #0F1216;
+  --ua-fg: #FFFFFF;
+  --ua-text: rgba(255, 255, 255, 0.82);
+  --ua-text-muted: rgba(255, 255, 255, 0.65);
+  --ua-text-faint: rgba(255, 255, 255, 0.6);
+  --ua-title: #FFFFFF;
+  --ua-rule: rgba(255, 255, 255, 0.16);
+  --ua-rule-strong: #FFFFFF;
+  --ua-rule-warm: rgba(255, 255, 255, 0.24);
+  --ua-chrome: #1C1C1C;
+  --ua-ok: #6FCF97;
+  --ua-err: #FF8A80;
+  /* role tokens of admin controls follow the theme; palette tokens (--ua-ink, --ua-white, ...) never change */
+  --ua-disabled-bg: #1C1C1C;
+  --ua-disabled-border: rgba(255, 255, 255, 0.16);
+  --ua-disabled-fg: rgba(255, 255, 255, 0.55);
+  --ua-error-fg: #FFFFFF;
+  --ua-input-focus-border: #FFFFFF;
+  --ua-scrim-cart: rgba(0, 0, 0, 0.7);
+  --ua-selection-fg: #141413;
+  --ua-inverse: #FFFFFF;
+  --ua-on-inverse: #141413;
+  --ua-field: #111111;
+  --ua-field-focus: #1C1C1C;
+  --ua-wipe: var(--ua-accent);
+  --ua-on-wipe: var(--ua-on-accent);
+  --ua-scrim: rgba(0, 0, 0, 0.9);
+  --ua-accent-ring: var(--ua-accent-ring-dark);
+  --ua-accent-rim: var(--ua-accent-rim-dark);
+}
+
+::selection { background: var(--ua-selection-bg); color: var(--ua-selection-fg); }
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ua-dur-link: 0ms; --ua-dur-fast: 0ms; --ua-dur-ui: 0ms; --ua-dur-card: 0ms;
+    --ua-dur-sheet: 0ms; --ua-dur-cart: 0ms; --ua-dur-tab-line: 0ms; --ua-dur-wipe: 0ms;
+    --ua-dur-splash-out: 0ms; --ua-dur-drawer: 0ms; --ua-dur-gauge: 0ms;
+  }
+}
+
+:root {
+  --ua-layer-0: 0;
+  --ua-layer-1: 1;
+  --ua-layer-2: 2;
+  --ua-layer-3: 3;
+  --ua-layer-4: 4;
+  --ua-layer-5: 5;
+  --ua-layer-bg: var(--ua-layer-0);
+  --ua-layer-content: var(--ua-layer-1);
+  --ua-layer-nav: var(--ua-layer-2);
+  --ua-layer-overlay: var(--ua-layer-3);
+  --ua-layer-system: var(--ua-layer-4);
+  /* Above the header (15), the bottom bar (35) and the drawers (45): the palette dims the whole page. */
+  --ua-layer-palette: 60;
+  /* Shell layers by name, values unchanged from before the gate covered every shell CSS file (R4-m-12). */
+  --ua-layer-tools: 10;
+  --ua-layer-head: 15;
+  --ua-layer-editor: 20;
+  --ua-layer-inspector: 30;
+  --ua-layer-bar: 35;
+  --ua-layer-popover: 40;
+  --ua-layer-alert: 41;
+  --ua-layer-drawer: 45;
+}

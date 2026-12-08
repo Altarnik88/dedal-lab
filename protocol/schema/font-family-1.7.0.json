@@ -1,0 +1,13 @@
+{
+  "$id": "https://ua.invalid/schema/font-family-1.7.0.json",
+  "title": "FontFamily",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "family", "source"],
+  "properties": {
+    "id": { "type": "string" },
+    "family": { "type": "string" },
+    "source": { "type": "string" },
+    "license": { "type": "string" }
+  }
+}

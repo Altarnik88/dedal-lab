@@ -1,0 +1,68 @@
+name: Bug report
+description: Something does not work as documented
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not report security problems here. Use private vulnerability reporting, see SECURITY.md.
+        Remove secrets, real customer data and private URLs from everything you paste.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps, starting from a clean checkout if you can.
+      placeholder: |
+        1. docker compose up
+        2. Open https://localhost:8443 and sign in as demo-owner
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: setup
+    attributes:
+      label: How you run it
+      options:
+        - Demo stack (docker compose up)
+        - Release build behind a reverse proxy
+        - Built from source for development
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: A release tag, or the output of `git rev-parse HEAD`.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Admin interface (packages/shell)
+        - Admin server (crates/admin-bff)
+        - Adapter protocol or reference adapter
+        - Sign-in and permissions
+        - Docs
+        - Not sure
+  - type: input
+    id: environment
+    attributes:
+      label: OS, Docker version, browser
+      placeholder: Ubuntu 24.04, Docker 26.1, Firefox 140
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Server log lines, browser console errors, or a screenshot.
+      render: shell

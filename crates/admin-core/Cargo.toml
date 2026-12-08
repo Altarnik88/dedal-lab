@@ -1,0 +1,21 @@
+[package]
+name = "admin-core"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[features]
+default = ["dev-login"]
+dev-login = []
+
+[dependencies]
+hmac.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha1.workspace = true
+subtle.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

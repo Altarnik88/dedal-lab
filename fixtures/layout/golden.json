@@ -1,0 +1,406 @@
+{
+  "context": {
+    "category": "kitchen",
+    "items": [
+      "03",
+      "09",
+      "35"
+    ],
+    "template": "goods"
+  },
+  "css": "@property --ua-l-gap{syntax:\"*\";inherits:false}\n@property --ua-l-pad{syntax:\"*\";inherits:false}\n@property --ua-l-fs{syntax:\"*\";inherits:false}\n@property --ua-l-lh{syntax:\"*\";inherits:false}\n@property --ua-l-ratio{syntax:\"*\";inherits:false}\n@property --ua-l-order{syntax:\"*\";inherits:false}\n@property --ua-l-display{syntax:\"*\";inherits:false}\n@property --ua-l-align{syntax:\"*\";inherits:false}\n@layer ua-base, ua-template, ua-category, ua-item;\n@layer ua-template{\n[data-ua-template=\"goods\"] [data-ua-node=\"pdp.gallery\"]{--ua-l-ratio:4 / 5}\n[data-ua-template=\"goods\"] [data-ua-node=\"pdp.hero\"]{--ua-l-gap:var(--ua-space-12,32px)}\n[data-ua-template=\"goods\"] [data-ua-node=\"pdp.title\"]{--ua-l-fs:var(--ua-type-4,clamp(24px,calc(20px + 1.2cqi),30px));--ua-l-lh:var(--ua-lead-4,1.25)}\n@container ua-page (min-width:768px){\n[data-ua-template=\"goods\"] [data-ua-node=\"pdp.hero\"]{--ua-l-a:5;--ua-l-b:7}\n}\n@container ua-page (max-width:767px){\n[data-ua-template=\"goods\"] [data-ua-node=\"pdp.title\"]{--ua-l-fs:var(--ua-type-2,20px);--ua-l-lh:var(--ua-lead-2,1.4)}\n}\n}\n@layer ua-category{\n[data-ua-category=\"kitchen\"] [data-ua-node=\"pdp.title\"]{--ua-l-fs:var(--ua-type-5,clamp(28px,calc(22px + 1.8cqi),38px));--ua-l-lh:var(--ua-lead-5,1.18)}\n}\n@layer ua-item{\n[data-ua-item=\"35\"] [data-ua-node=\"pdp.buy\"]{--ua-l-display:initial}\n[data-ua-item=\"03\"] [data-ua-node=\"pdp.desc\"]{--ua-m-name:ua-rise;--ua-m-dur:900ms;--ua-m-delay:160ms;--ua-m-timeline:view()}\n@container ua-page (min-width:768px){\n[data-ua-item=\"03\"] [data-ua-node=\"pdp.hero\"]{--ua-l-a:8;--ua-l-b:4}\n}\n@container ua-page (max-width:767px){\n[data-ua-item=\"03\"] [data-ua-node=\"pdp.hero\"]{--ua-l-a:4;--ua-l-b:4}\n[data-ua-item=\"03\"] [data-ua-node=\"pdp.info\"]{--ua-l-order:-1}\n}\n}\n",
+  "resolved": [
+    {
+      "bp": "desktop",
+      "from": "desktop",
+      "item": "03",
+      "level": "item",
+      "node": "pdp.hero",
+      "prop": "split",
+      "value": 8
+    },
+    {
+      "bp": "phone",
+      "from": "phone",
+      "item": "03",
+      "level": "item",
+      "node": "pdp.hero",
+      "prop": "split",
+      "value": "stack"
+    },
+    {
+      "bp": "desktop",
+      "from": "desktop",
+      "item": "03",
+      "level": "template",
+      "node": "pdp.hero",
+      "prop": "gap",
+      "value": "xl"
+    },
+    {
+      "bp": "phone",
+      "from": "desktop",
+      "item": "03",
+      "level": "template",
+      "node": "pdp.hero",
+      "prop": "gap",
+      "value": "xl"
+    },
+    {
+      "bp": "desktop",
+      "from": "desktop",
+      "item": "03",
+      "level": "template",
+      "node": "pdp.gallery",
+      "prop": "aspect",
+      "value": "4:5"
+    },
+    {
+      "bp": "phone",
+      "from": "desktop",
+      "item": "03",
+      "level": "template",
+      "node": "pdp.gallery",
+      "prop": "aspect",
+      "value": "4:5"
+    },
+    {
+      "bp": "phone",
+      "from": "phone",
+      "item": "03",
+      "level": "item",
+      "node": "pdp.info",
+      "prop": "order",
+      "value": -1
+    },
+    {
+      "bp": "desktop",
+      "from": "desktop",
+      "item": "03",
+      "level": "category",
+      "node": "pdp.title",
+      "prop": "type",
+      "value": 5
+    },
+    {
+      "bp": "phone",
+      "from": "desktop",
+      "item": "03",
+      "level": "category",
+      "node": "pdp.title",
+      "prop": "type",
+      "value": 5
+    },
+    {
+      "bp": "desktop",
+      "from": "desktop",
+      "item": "03",
+      "level": "item",
+      "node": "pdp.desc",
+      "prop": "motion",
+      "value": {
+        "delay": 2,
+        "preset": "rise",
+        "speed": "slow",
+        "trigger": "enter"
+      }
+    },
+    {
+      "bp": "phone",
+      "from": "desktop",
+      "item": "03",
+      "level": "item",
+      "node": "pdp.desc",
+      "prop": "motion",
+      "value": {
+        "delay": 2,
+        "preset": "rise",
+        "speed": "slow",
+        "trigger": "enter"
+      }
+    },
+    {
+      "bp": "desktop",
+      "from": "desktop",
+      "item": "09",
+      "level": "template",
+      "node": "pdp.hero",
+      "prop": "split",
+      "value": 5
+    },
+    {
+      "bp": "desktop",
+      "from": "desktop",
+      "item": "09",
+      "level": "template",
+      "node": "pdp.hero",
+      "prop": "gap",
+      "value": "xl"
+    },
+    {
+      "bp": "phone",
+      "from": "desktop",
+      "item": "09",
+      "level": "template",
+      "node": "pdp.hero",
+      "prop": "gap",
+      "value": "xl"
+    },
+    {
+      "bp": "desktop",
+      "from": "desktop",
+      "item": "09",
+      "level": "template",
+      "node": "pdp.gallery",
+      "prop": "aspect",
+      "value": "4:5"
+    },
+    {
+      "bp": "phone",
+      "from": "desktop",
+      "item": "09",
+      "level": "template",
+      "node": "pdp.gallery",
+      "prop": "aspect",
+      "value": "4:5"
+    },
+    {
+      "bp": "desktop",
+      "from": "desktop",
+      "item": "09",
+      "level": "category",
+      "node": "pdp.title",
+      "prop": "type",
+      "value": 5
+    },
+    {
+      "bp": "phone",
+      "from": "desktop",
+      "item": "09",
+      "level": "category",
+      "node": "pdp.title",
+      "prop": "type",
+      "value": 5
+    },
+    {
+      "bp": "desktop",
+      "from": "desktop",
+      "item": "35",
+      "level": "template",
+      "node": "pdp.hero",
+      "prop": "split",
+      "value": 5
+    },
+    {
+      "bp": "desktop",
+      "from": "desktop",
+      "item": "35",
+      "level": "template",
+      "node": "pdp.hero",
+      "prop": "gap",
+      "value": "xl"
+    },
+    {
+      "bp": "phone",
+      "from": "desktop",
+      "item": "35",
+      "level": "template",
+      "node": "pdp.hero",
+      "prop": "gap",
+      "value": "xl"
+    },
+    {
+      "bp": "desktop",
+      "from": "desktop",
+      "item": "35",
+      "level": "template",
+      "node": "pdp.gallery",
+      "prop": "aspect",
+      "value": "4:5"
+    },
+    {
+      "bp": "phone",
+      "from": "desktop",
+      "item": "35",
+      "level": "template",
+      "node": "pdp.gallery",
+      "prop": "aspect",
+      "value": "4:5"
+    },
+    {
+      "bp": "desktop",
+      "from": "desktop",
+      "item": "35",
+      "level": "category",
+      "node": "pdp.title",
+      "prop": "type",
+      "value": 5
+    },
+    {
+      "bp": "phone",
+      "from": "desktop",
+      "item": "35",
+      "level": "category",
+      "node": "pdp.title",
+      "prop": "type",
+      "value": 5
+    },
+    {
+      "bp": "desktop",
+      "from": "desktop",
+      "item": "35",
+      "level": "item",
+      "node": "pdp.buy",
+      "prop": "visible",
+      "value": true
+    },
+    {
+      "bp": "phone",
+      "from": "desktop",
+      "item": "35",
+      "level": "item",
+      "node": "pdp.buy",
+      "prop": "visible",
+      "value": true
+    }
+  ],
+  "rules": [
+    {
+      "bp": "desktop",
+      "node": "pdp.hero",
+      "scope": {
+        "key": "goods",
+        "level": "template"
+      },
+      "set": {
+        "prop": "split",
+        "value": 5
+      }
+    },
+    {
+      "bp": "desktop",
+      "node": "pdp.hero",
+      "scope": {
+        "key": "goods",
+        "level": "template"
+      },
+      "set": {
+        "prop": "gap",
+        "value": "xl"
+      }
+    },
+    {
+      "bp": "desktop",
+      "node": "pdp.title",
+      "scope": {
+        "key": "goods",
+        "level": "template"
+      },
+      "set": {
+        "prop": "type",
+        "value": 4
+      }
+    },
+    {
+      "bp": "phone",
+      "node": "pdp.title",
+      "scope": {
+        "key": "goods",
+        "level": "template"
+      },
+      "set": {
+        "prop": "type",
+        "value": 2
+      }
+    },
+    {
+      "bp": "desktop",
+      "node": "pdp.hero",
+      "scope": {
+        "key": "03",
+        "level": "item"
+      },
+      "set": {
+        "prop": "split",
+        "value": 8
+      }
+    },
+    {
+      "bp": "phone",
+      "node": "pdp.hero",
+      "scope": {
+        "key": "03",
+        "level": "item"
+      },
+      "set": {
+        "prop": "split",
+        "value": "stack"
+      }
+    },
+    {
+      "bp": "desktop",
+      "node": "pdp.title",
+      "scope": {
+        "key": "kitchen",
+        "level": "category"
+      },
+      "set": {
+        "prop": "type",
+        "value": 5
+      }
+    },
+    {
+      "bp": "phone",
+      "node": "pdp.info",
+      "scope": {
+        "key": "03",
+        "level": "item"
+      },
+      "set": {
+        "prop": "order",
+        "value": -1
+      }
+    },
+    {
+      "bp": "desktop",
+      "node": "pdp.gallery",
+      "scope": {
+        "key": "goods",
+        "level": "template"
+      },
+      "set": {
+        "prop": "aspect",
+        "value": "4:5"
+      }
+    },
+    {
+      "bp": "desktop",
+      "node": "pdp.buy",
+      "scope": {
+        "key": "35",
+        "level": "item"
+      },
+      "set": {
+        "prop": "visible",
+        "value": true
+      }
+    },
+    {
+      "bp": "desktop",
+      "node": "pdp.desc",
+      "scope": {
+        "key": "03",
+        "level": "item"
+      },
+      "set": {
+        "prop": "motion",
+        "value": {
+          "delay": 2,
+          "preset": "rise",
+          "speed": "slow",
+          "trigger": "enter"
+        }
+      }
+    }
+  ]
+}

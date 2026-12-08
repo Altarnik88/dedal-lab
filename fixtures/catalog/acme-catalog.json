@@ -1,0 +1,6714 @@
+{
+  "captured": "synthetic",
+  "source": "Acme Store demo catalog (scripts/gen-acme-catalog.mjs)",
+  "items": [
+    {
+      "sku": "01",
+      "name": "Acme Electric Kettle 1.7 L",
+      "gas": "Kitchen",
+      "condition": "New",
+      "price": 28,
+      "page": "/product/acme-electric-kettle-1-7-l",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "01",
+        "slug": "acme-electric-kettle-1-7-l",
+        "name": "Acme Electric Kettle 1.7 L",
+        "category": "Kitchen",
+        "condition": "New",
+        "price": 28,
+        "photos": [
+          "assets/catalog/01.svg"
+        ],
+        "subtext": "1.7 L, 2200 W",
+        "dimensions": "22 × 16 × 24 cm",
+        "color": "Brushed steel",
+        "maker": "Acme Corp.",
+        "weight_label": "1.1 kg",
+        "bg_hex": "#E8EEF6",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "01",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$28",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Kitchen",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "1.7 L, 2200 W",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "22 × 16 × 24 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "1.1 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Brushed steel",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "02",
+      "name": "Acme Toaster 2-Slot",
+      "gas": "Kitchen",
+      "condition": "New",
+      "price": 33,
+      "page": "/product/acme-toaster-2-slot",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "02",
+        "slug": "acme-toaster-2-slot",
+        "name": "Acme Toaster 2-Slot",
+        "category": "Kitchen",
+        "condition": "New",
+        "price": 33,
+        "photos": [
+          "assets/catalog/02.svg"
+        ],
+        "subtext": "850 W, 7 browning levels",
+        "dimensions": "28 × 17 × 19 cm",
+        "color": "Matte white",
+        "maker": "Acme Corp.",
+        "weight_label": "1.4 kg",
+        "bg_hex": "#E8EEF6",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "02",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$33",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Kitchen",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "850 W, 7 browning levels",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "28 × 17 × 19 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "1.4 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Matte white",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "03",
+      "name": "Acme Hand Blender 600 W",
+      "gas": "Kitchen",
+      "condition": "New",
+      "price": 39,
+      "page": "/product/acme-hand-blender-600-w",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "03",
+        "slug": "acme-hand-blender-600-w",
+        "name": "Acme Hand Blender 600 W",
+        "category": "Kitchen",
+        "condition": "New",
+        "price": 39,
+        "photos": [
+          "assets/catalog/03.svg"
+        ],
+        "subtext": "600 W, 2 speeds",
+        "dimensions": "6 × 6 × 38 cm",
+        "color": "Graphite",
+        "maker": "Acme Corp.",
+        "weight_label": "0.9 kg",
+        "bg_hex": "#E8EEF6",
+        "warranty": "24 months",
+        "kit": "Blender, 600 ml beaker, whisk, quick start guide",
+        "material": "Stainless steel, BPA-free plastic",
+        "power": "600 W",
+        "description": "Compact hand blender for soups, smoothies and sauces. Two speeds and a detachable steel shaft."
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "03",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$39",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Kitchen",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "600 W, 2 speeds",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "6 × 6 × 38 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.9 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Graphite",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "kit",
+          "label": "In the box",
+          "labels": {
+            "ru": "Комплектация"
+          },
+          "value": "Blender, 600 ml beaker, whisk, quick start guide",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "material",
+          "label": "Material",
+          "labels": {
+            "ru": "Материал"
+          },
+          "value": "Stainless steel, BPA-free plastic",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "power",
+          "label": "Power",
+          "labels": {
+            "ru": "Мощность"
+          },
+          "value": "600 W",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "description",
+          "label": "Description",
+          "labels": {
+            "ru": "Описание"
+          },
+          "value": "Compact hand blender for soups, smoothies and sauces. Two speeds and a detachable steel shaft.",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "04",
+      "name": "Acme Coffee Grinder",
+      "gas": "Kitchen",
+      "condition": "New",
+      "price": 31,
+      "page": "/product/acme-coffee-grinder",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "04",
+        "slug": "acme-coffee-grinder",
+        "name": "Acme Coffee Grinder",
+        "category": "Kitchen",
+        "condition": "New",
+        "price": 31,
+        "photos": [
+          "assets/catalog/04.svg"
+        ],
+        "subtext": "150 W, 60 g bowl",
+        "dimensions": "10 × 10 × 18 cm",
+        "color": "Black",
+        "maker": "Acme Corp.",
+        "weight_label": "0.8 kg",
+        "bg_hex": "#E8EEF6",
+        "warranty": "24 months",
+        "kit": "Grinder, cleaning brush, quick start guide",
+        "material": "Stainless steel blades, ABS body",
+        "power": "150 W",
+        "description": "Blade grinder for coffee beans and spices. One-button pulse control."
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "04",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$31",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Kitchen",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "150 W, 60 g bowl",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "10 × 10 × 18 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.8 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Black",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "kit",
+          "label": "In the box",
+          "labels": {
+            "ru": "Комплектация"
+          },
+          "value": "Grinder, cleaning brush, quick start guide",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "material",
+          "label": "Material",
+          "labels": {
+            "ru": "Материал"
+          },
+          "value": "Stainless steel blades, ABS body",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "power",
+          "label": "Power",
+          "labels": {
+            "ru": "Мощность"
+          },
+          "value": "150 W",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "description",
+          "label": "Description",
+          "labels": {
+            "ru": "Описание"
+          },
+          "value": "Blade grinder for coffee beans and spices. One-button pulse control.",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "05",
+      "name": "Acme Drip Coffee Maker",
+      "gas": "Kitchen",
+      "condition": "New",
+      "price": 67,
+      "page": "/product/acme-drip-coffee-maker",
+      "revision": 1,
+      "poster_stale": true,
+      "drift": false,
+      "item": {
+        "sku": "05",
+        "slug": "acme-drip-coffee-maker",
+        "name": "Acme Drip Coffee Maker",
+        "category": "Kitchen",
+        "condition": "New",
+        "price": 67,
+        "photos": [
+          "assets/catalog/05.svg"
+        ],
+        "subtext": "1.25 L, 900 W",
+        "dimensions": "25 × 20 × 33 cm",
+        "color": "Black",
+        "maker": "Acme Corp.",
+        "weight_label": "2.2 kg",
+        "bg_hex": "#E8EEF6",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "05",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$67",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Kitchen",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "1.25 L, 900 W",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "25 × 20 × 33 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "2.2 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Black",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "06",
+      "name": "Acme Kitchen Scale",
+      "gas": "Kitchen",
+      "condition": "New",
+      "price": 14,
+      "page": "/product/acme-kitchen-scale",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "06",
+        "slug": "acme-kitchen-scale",
+        "name": "Acme Kitchen Scale",
+        "category": "Kitchen",
+        "condition": "New",
+        "price": 14,
+        "photos": [
+          "assets/catalog/06.svg"
+        ],
+        "subtext": "up to 5 kg, 1 g step",
+        "dimensions": "20 × 15 × 2 cm",
+        "color": "Glass",
+        "maker": "Acme Corp.",
+        "weight_label": "0.4 kg",
+        "bg_hex": "#E8EEF6",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "06",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$14",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Kitchen",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "up to 5 kg, 1 g step",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "20 × 15 × 2 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.4 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Glass",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "07",
+      "name": "Acme Desk Fan 25 cm",
+      "gas": "Climate",
+      "condition": "Refurbished",
+      "price": 24,
+      "page": "/product/acme-desk-fan-25-cm",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "07",
+        "slug": "acme-desk-fan-25-cm",
+        "name": "Acme Desk Fan 25 cm",
+        "category": "Climate",
+        "condition": "Refurbished",
+        "price": 24,
+        "photos": [
+          "assets/catalog/07.svg"
+        ],
+        "subtext": "35 W, 3 speeds",
+        "dimensions": "28 × 22 × 40 cm",
+        "color": "White",
+        "maker": "Acme Corp.",
+        "weight_label": "1.6 kg",
+        "bg_hex": "#E7F3EE",
+        "warranty": "12 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "07",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$24",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Climate",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "Refurbished",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "35 W, 3 speeds",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "28 × 22 × 40 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "1.6 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "White",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "12 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "08",
+      "name": "Acme Ceramic Heater",
+      "gas": "Climate",
+      "condition": "New",
+      "price": 44,
+      "page": "/product/acme-ceramic-heater",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "08",
+        "slug": "acme-ceramic-heater",
+        "name": "Acme Ceramic Heater",
+        "category": "Climate",
+        "condition": "New",
+        "price": 44,
+        "photos": [
+          "assets/catalog/08.svg"
+        ],
+        "subtext": "1500 W, thermostat",
+        "dimensions": "18 × 14 × 26 cm",
+        "color": "Grey",
+        "maker": "Acme Corp.",
+        "weight_label": "1.3 kg",
+        "bg_hex": "#E7F3EE",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "08",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$44",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Climate",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "1500 W, thermostat",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "18 × 14 × 26 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "1.3 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Grey",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "09",
+      "name": "Acme Ultrasonic Humidifier",
+      "gas": "Climate",
+      "condition": "New",
+      "price": 50,
+      "page": "/product/acme-ultrasonic-humidifier",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "09",
+        "slug": "acme-ultrasonic-humidifier",
+        "name": "Acme Ultrasonic Humidifier",
+        "category": "Climate",
+        "condition": "New",
+        "price": 50,
+        "photos": [
+          "assets/catalog/09.svg"
+        ],
+        "subtext": "3 L tank, 25 m²",
+        "dimensions": "17 × 17 × 30 cm",
+        "color": "White",
+        "maker": "Acme Corp.",
+        "weight_label": "1.0 kg",
+        "bg_hex": "#E7F3EE",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "09",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$50",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Climate",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "3 L tank, 25 m²",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "17 × 17 × 30 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "1.0 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "White",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "10",
+      "name": "Acme Air Purifier",
+      "gas": "Climate",
+      "condition": "New",
+      "price": 111,
+      "page": "/product/acme-air-purifier",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "10",
+        "slug": "acme-air-purifier",
+        "name": "Acme Air Purifier",
+        "category": "Climate",
+        "condition": "New",
+        "price": 111,
+        "photos": [
+          "assets/catalog/10.svg"
+        ],
+        "subtext": "HEPA H13, 30 m²",
+        "dimensions": "22 × 22 × 45 cm",
+        "color": "Light grey",
+        "maker": "Acme Corp.",
+        "weight_label": "3.1 kg",
+        "bg_hex": "#E7F3EE",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "10",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$111",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Climate",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "HEPA H13, 30 m²",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "22 × 22 × 45 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "3.1 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Light grey",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "11",
+      "name": "Acme Tower Fan",
+      "gas": "Climate",
+      "condition": "New",
+      "price": 61,
+      "page": "/product/acme-tower-fan",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": true,
+      "item": {
+        "sku": "11",
+        "slug": "acme-tower-fan",
+        "name": "Acme Tower Fan",
+        "category": "Climate",
+        "condition": "New",
+        "price": 61,
+        "photos": [
+          "assets/catalog/11.svg"
+        ],
+        "subtext": "45 W, timer",
+        "dimensions": "25 × 25 × 92 cm",
+        "color": "Black",
+        "maker": "Acme Corp.",
+        "weight_label": "3.4 kg",
+        "bg_hex": "#E7F3EE",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "11",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$61",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Climate",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "45 W, timer",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "25 × 25 × 92 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "3.4 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Black",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "12",
+      "name": "Acme Digital Thermometer",
+      "gas": "Climate",
+      "condition": "New",
+      "price": 9,
+      "page": "/product/acme-digital-thermometer",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "12",
+        "slug": "acme-digital-thermometer",
+        "name": "Acme Digital Thermometer",
+        "category": "Climate",
+        "condition": "New",
+        "price": 9,
+        "photos": [
+          "assets/catalog/12.svg"
+        ],
+        "subtext": "indoor, humidity",
+        "dimensions": "10 × 2 × 7 cm",
+        "color": "White",
+        "maker": "Acme Corp.",
+        "weight_label": "0.1 kg",
+        "bg_hex": "#E7F3EE",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "12",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$9",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Climate",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "indoor, humidity",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "10 × 2 × 7 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.1 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "White",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "13",
+      "name": "Acme LED Desk Lamp",
+      "gas": "Lighting",
+      "condition": "New",
+      "price": 37,
+      "page": "/product/acme-led-desk-lamp",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "13",
+        "slug": "acme-led-desk-lamp",
+        "name": "Acme LED Desk Lamp",
+        "category": "Lighting",
+        "condition": "New",
+        "price": 37,
+        "photos": [
+          "assets/catalog/13.svg"
+        ],
+        "subtext": "8 W, 3 colour modes",
+        "dimensions": "16 × 16 × 45 cm",
+        "color": "Black",
+        "maker": "Acme Corp.",
+        "weight_label": "0.9 kg",
+        "bg_hex": "#F6F1E4",
+        "warranty": "24 months",
+        "kit": "Lamp, USB-C cable, quick start guide",
+        "material": "Aluminium, polycarbonate diffuser",
+        "power": "8 W",
+        "description": "Adjustable LED desk lamp with three colour temperatures and memory of the last brightness."
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "13",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$37",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Lighting",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "8 W, 3 colour modes",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "16 × 16 × 45 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.9 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Black",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "kit",
+          "label": "In the box",
+          "labels": {
+            "ru": "Комплектация"
+          },
+          "value": "Lamp, USB-C cable, quick start guide",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "material",
+          "label": "Material",
+          "labels": {
+            "ru": "Материал"
+          },
+          "value": "Aluminium, polycarbonate diffuser",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "power",
+          "label": "Power",
+          "labels": {
+            "ru": "Мощность"
+          },
+          "value": "8 W",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "description",
+          "label": "Description",
+          "labels": {
+            "ru": "Описание"
+          },
+          "value": "Adjustable LED desk lamp with three colour temperatures and memory of the last brightness.",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "14",
+      "name": "Acme Floor Lamp",
+      "gas": "Lighting",
+      "condition": "Refurbished",
+      "price": 78,
+      "page": "/product/acme-floor-lamp",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "14",
+        "slug": "acme-floor-lamp",
+        "name": "Acme Floor Lamp",
+        "category": "Lighting",
+        "condition": "Refurbished",
+        "price": 78,
+        "photos": [
+          "assets/catalog/14.svg"
+        ],
+        "subtext": "E27, up to 60 W",
+        "dimensions": "30 × 30 × 160 cm",
+        "color": "Oak / white",
+        "maker": "Acme Corp.",
+        "weight_label": "4.2 kg",
+        "bg_hex": "#F6F1E4",
+        "warranty": "12 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "14",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$78",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Lighting",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "Refurbished",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "E27, up to 60 W",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "30 × 30 × 160 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "4.2 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Oak / white",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "12 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "15",
+      "name": "Acme Clip Reading Light",
+      "gas": "Lighting",
+      "condition": "New",
+      "price": 13,
+      "page": "/product/acme-clip-reading-light",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "15",
+        "slug": "acme-clip-reading-light",
+        "name": "Acme Clip Reading Light",
+        "category": "Lighting",
+        "condition": "New",
+        "price": 13,
+        "photos": [
+          "assets/catalog/15.svg"
+        ],
+        "subtext": "3 W, USB-C",
+        "dimensions": "8 × 5 × 30 cm",
+        "color": "White",
+        "maker": "Acme Corp.",
+        "weight_label": "0.2 kg",
+        "bg_hex": "#F6F1E4",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "15",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$13",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Lighting",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "3 W, USB-C",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "8 × 5 × 30 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.2 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "White",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "16",
+      "name": "Acme LED Bulb E27 9 W",
+      "gas": "Lighting",
+      "condition": "New",
+      "price": 5,
+      "page": "/product/acme-led-bulb-e27-9-w",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "16",
+        "slug": "acme-led-bulb-e27-9-w",
+        "name": "Acme LED Bulb E27 9 W",
+        "category": "Lighting",
+        "condition": "New",
+        "price": 5,
+        "photos": [
+          "assets/catalog/16.svg"
+        ],
+        "subtext": "806 lm, 2700 K",
+        "dimensions": "6 × 6 × 11 cm",
+        "color": "Frosted",
+        "maker": "Acme Corp.",
+        "weight_label": "0.05 kg",
+        "bg_hex": "#F6F1E4",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "16",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$5",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Lighting",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "806 lm, 2700 K",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "6 × 6 × 11 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.05 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Frosted",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "17",
+      "name": "Acme Night Light",
+      "gas": "Lighting",
+      "condition": "New",
+      "price": 8,
+      "page": "/product/acme-night-light",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "17",
+        "slug": "acme-night-light",
+        "name": "Acme Night Light",
+        "category": "Lighting",
+        "condition": "New",
+        "price": 8,
+        "photos": [
+          "assets/catalog/17.svg"
+        ],
+        "subtext": "0.5 W, light sensor",
+        "dimensions": "7 × 4 × 9 cm",
+        "color": "White",
+        "maker": "Acme Corp.",
+        "weight_label": "0.08 kg",
+        "bg_hex": "#F6F1E4",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "17",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$8",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Lighting",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "0.5 W, light sensor",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "7 × 4 × 9 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.08 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "White",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "18",
+      "name": "Acme LED Strip 5 m",
+      "gas": "Lighting",
+      "condition": "New",
+      "price": 21,
+      "page": "/product/acme-led-strip-5-m",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "18",
+        "slug": "acme-led-strip-5-m",
+        "name": "Acme LED Strip 5 m",
+        "category": "Lighting",
+        "condition": "New",
+        "price": 21,
+        "photos": [
+          "assets/catalog/18.svg"
+        ],
+        "subtext": "12 W/m, warm white",
+        "dimensions": "5 m",
+        "color": "White",
+        "maker": "Acme Corp.",
+        "weight_label": "0.3 kg",
+        "bg_hex": "#F6F1E4",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "18",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$21",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Lighting",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "12 W/m, warm white",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "5 m",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.3 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "White",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "19",
+      "name": "Acme Notebook A5 Dotted",
+      "gas": "Stationery",
+      "condition": "New",
+      "price": 5,
+      "page": "/product/acme-notebook-a5-dotted",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "19",
+        "slug": "acme-notebook-a5-dotted",
+        "name": "Acme Notebook A5 Dotted",
+        "category": "Stationery",
+        "condition": "New",
+        "price": 5,
+        "photos": [
+          "assets/catalog/19.svg"
+        ],
+        "subtext": "96 sheets, 100 g/m²",
+        "dimensions": "14.8 × 21 cm",
+        "color": "Navy",
+        "maker": "Acme Corp.",
+        "weight_label": "0.3 kg",
+        "bg_hex": "#F3E9EE",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "19",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$5",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Stationery",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "96 sheets, 100 g/m²",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "14.8 × 21 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.3 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Navy",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "20",
+      "name": "Acme Gel Pen Set (6)",
+      "gas": "Stationery",
+      "condition": "New",
+      "price": 5,
+      "page": "/product/acme-gel-pen-set-6",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "20",
+        "slug": "acme-gel-pen-set-6",
+        "name": "Acme Gel Pen Set (6)",
+        "category": "Stationery",
+        "condition": "New",
+        "price": 5,
+        "photos": [
+          "assets/catalog/20.svg"
+        ],
+        "subtext": "0.5 mm, 6 colours",
+        "dimensions": "15 × 8 × 1 cm",
+        "color": "Assorted",
+        "maker": "Acme Corp.",
+        "weight_label": "0.06 kg",
+        "bg_hex": "#F3E9EE",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "20",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$5",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Stationery",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "0.5 mm, 6 colours",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "15 × 8 × 1 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.06 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Assorted",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "21",
+      "name": "Acme Sticky Notes 76 × 76",
+      "gas": "Stationery",
+      "condition": "Refurbished",
+      "price": 5,
+      "page": "/product/acme-sticky-notes-76-76",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "21",
+        "slug": "acme-sticky-notes-76-76",
+        "name": "Acme Sticky Notes 76 × 76",
+        "category": "Stationery",
+        "condition": "Refurbished",
+        "price": 5,
+        "photos": [
+          "assets/catalog/21.svg"
+        ],
+        "subtext": "4 × 100 sheets",
+        "dimensions": "7.6 × 7.6 cm",
+        "color": "Pastel",
+        "maker": "Acme Corp.",
+        "weight_label": "0.2 kg",
+        "bg_hex": "#F3E9EE",
+        "warranty": "12 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "21",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$5",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Stationery",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "Refurbished",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "4 × 100 sheets",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "7.6 × 7.6 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.2 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Pastel",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "12 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "22",
+      "name": "Acme Mechanical Pencil 0.5",
+      "gas": "Stationery",
+      "condition": "New",
+      "price": 5,
+      "page": "/product/acme-mechanical-pencil-0-5",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "22",
+        "slug": "acme-mechanical-pencil-0-5",
+        "name": "Acme Mechanical Pencil 0.5",
+        "category": "Stationery",
+        "condition": "New",
+        "price": 5,
+        "photos": [
+          "assets/catalog/22.svg"
+        ],
+        "subtext": "0.5 mm, eraser",
+        "dimensions": "14 cm",
+        "color": "Silver",
+        "maker": "Acme Corp.",
+        "weight_label": "0.01 kg",
+        "bg_hex": "#F3E9EE",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "22",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$5",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Stationery",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "0.5 mm, eraser",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "14 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.01 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Silver",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "23",
+      "name": "Acme Ring Binder A4",
+      "gas": "Stationery",
+      "condition": "New",
+      "price": 5,
+      "page": "/product/acme-ring-binder-a4",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "23",
+        "slug": "acme-ring-binder-a4",
+        "name": "Acme Ring Binder A4",
+        "category": "Stationery",
+        "condition": "New",
+        "price": 5,
+        "photos": [
+          "assets/catalog/23.svg"
+        ],
+        "subtext": "2 rings, 40 mm",
+        "dimensions": "32 × 29 × 5 cm",
+        "color": "Grey",
+        "maker": "Acme Corp.",
+        "weight_label": "0.4 kg",
+        "bg_hex": "#F3E9EE",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "23",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$5",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Stationery",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "2 rings, 40 mm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "32 × 29 × 5 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.4 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Grey",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "24",
+      "name": "Acme Highlighter Set (4)",
+      "gas": "Stationery",
+      "condition": "New",
+      "price": 5,
+      "page": "/product/acme-highlighter-set-4",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "24",
+        "slug": "acme-highlighter-set-4",
+        "name": "Acme Highlighter Set (4)",
+        "category": "Stationery",
+        "condition": "New",
+        "price": 5,
+        "photos": [
+          "assets/catalog/24.svg"
+        ],
+        "subtext": "chisel tip",
+        "dimensions": "12 × 6 × 2 cm",
+        "color": "Neon",
+        "maker": "Acme Corp.",
+        "weight_label": "0.05 kg",
+        "bg_hex": "#F3E9EE",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "24",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$5",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Stationery",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "chisel tip",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "12 × 6 × 2 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.05 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Neon",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "25",
+      "name": "Acme Desk Organizer",
+      "gas": "Office",
+      "condition": "New",
+      "price": 17,
+      "page": "/product/acme-desk-organizer",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "25",
+        "slug": "acme-desk-organizer",
+        "name": "Acme Desk Organizer",
+        "category": "Office",
+        "condition": "New",
+        "price": 17,
+        "photos": [
+          "assets/catalog/25.svg"
+        ],
+        "subtext": "5 compartments",
+        "dimensions": "25 × 12 × 10 cm",
+        "color": "Walnut",
+        "maker": "Acme Corp.",
+        "weight_label": "0.6 kg",
+        "bg_hex": "#ECEAF6",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "25",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$17",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Office",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "5 compartments",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "25 × 12 × 10 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.6 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Walnut",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "26",
+      "name": "Acme Paper Shredder",
+      "gas": "Office",
+      "condition": "New",
+      "price": 72,
+      "page": "/product/acme-paper-shredder",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "26",
+        "slug": "acme-paper-shredder",
+        "name": "Acme Paper Shredder",
+        "category": "Office",
+        "condition": "New",
+        "price": 72,
+        "photos": [
+          "assets/catalog/26.svg"
+        ],
+        "subtext": "6 sheets, cross cut",
+        "dimensions": "34 × 20 × 38 cm",
+        "color": "Black",
+        "maker": "Acme Corp.",
+        "weight_label": "4.5 kg",
+        "bg_hex": "#ECEAF6",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "26",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$72",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Office",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "6 sheets, cross cut",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "34 × 20 × 38 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "4.5 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Black",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "27",
+      "name": "Acme Stapler 24/6",
+      "gas": "Office",
+      "condition": "New",
+      "price": 7,
+      "page": "/product/acme-stapler-24-6",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "27",
+        "slug": "acme-stapler-24-6",
+        "name": "Acme Stapler 24/6",
+        "category": "Office",
+        "condition": "New",
+        "price": 7,
+        "photos": [
+          "assets/catalog/27.svg"
+        ],
+        "subtext": "up to 25 sheets",
+        "dimensions": "15 × 4 × 7 cm",
+        "color": "Black",
+        "maker": "Acme Corp.",
+        "weight_label": "0.3 kg",
+        "bg_hex": "#ECEAF6",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "27",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$7",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Office",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "up to 25 sheets",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "15 × 4 × 7 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.3 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Black",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "28",
+      "name": "Acme Laminator A4",
+      "gas": "Office",
+      "condition": "Refurbished",
+      "price": 37,
+      "page": "/product/acme-laminator-a4",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "28",
+        "slug": "acme-laminator-a4",
+        "name": "Acme Laminator A4",
+        "category": "Office",
+        "condition": "Refurbished",
+        "price": 37,
+        "photos": [
+          "assets/catalog/28.svg"
+        ],
+        "subtext": "2 rollers, 80–125 µm",
+        "dimensions": "36 × 10 × 6 cm",
+        "color": "White",
+        "maker": "Acme Corp.",
+        "weight_label": "1.4 kg",
+        "bg_hex": "#ECEAF6",
+        "warranty": "12 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "28",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$37",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Office",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "Refurbished",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "2 rollers, 80–125 µm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "36 × 10 × 6 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "1.4 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "White",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "12 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "29",
+      "name": "Acme Whiteboard 60 × 90",
+      "gas": "Office",
+      "condition": "New",
+      "price": 32,
+      "page": "/product/acme-whiteboard-60-90",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "29",
+        "slug": "acme-whiteboard-60-90",
+        "name": "Acme Whiteboard 60 × 90",
+        "category": "Office",
+        "condition": "New",
+        "price": 32,
+        "photos": [
+          "assets/catalog/29.svg"
+        ],
+        "subtext": "magnetic, aluminium frame",
+        "dimensions": "60 × 90 cm",
+        "color": "White",
+        "maker": "Acme Corp.",
+        "weight_label": "3.0 kg",
+        "bg_hex": "#ECEAF6",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "29",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$32",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Office",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "magnetic, aluminium frame",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "60 × 90 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "3.0 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "White",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "30",
+      "name": "Acme Monitor Stand",
+      "gas": "Office",
+      "condition": "New",
+      "price": 24,
+      "page": "/product/acme-monitor-stand",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "30",
+        "slug": "acme-monitor-stand",
+        "name": "Acme Monitor Stand",
+        "category": "Office",
+        "condition": "New",
+        "price": 24,
+        "photos": [
+          "assets/catalog/30.svg"
+        ],
+        "subtext": "up to 20 kg, drawer",
+        "dimensions": "54 × 22 × 10 cm",
+        "color": "Bamboo",
+        "maker": "Acme Corp.",
+        "weight_label": "1.9 kg",
+        "bg_hex": "#ECEAF6",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "30",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$24",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Office",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "up to 20 kg, drawer",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "54 × 22 × 10 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "1.9 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Bamboo",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "31",
+      "name": "Acme Bluetooth Speaker",
+      "gas": "Audio",
+      "condition": "New",
+      "price": 44,
+      "page": "/product/acme-bluetooth-speaker",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "31",
+        "slug": "acme-bluetooth-speaker",
+        "name": "Acme Bluetooth Speaker",
+        "category": "Audio",
+        "condition": "New",
+        "price": 44,
+        "photos": [
+          "assets/catalog/31.svg"
+        ],
+        "subtext": "10 W, 12 h battery",
+        "dimensions": "18 × 7 × 7 cm",
+        "color": "Teal",
+        "maker": "Acme Corp.",
+        "weight_label": "0.5 kg",
+        "bg_hex": "#E6F0F5",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "31",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$44",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Audio",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "10 W, 12 h battery",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "18 × 7 × 7 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.5 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Teal",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "32",
+      "name": "Acme Wired Headphones",
+      "gas": "Audio",
+      "condition": "New",
+      "price": 17,
+      "page": "/product/acme-wired-headphones",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "32",
+        "slug": "acme-wired-headphones",
+        "name": "Acme Wired Headphones",
+        "category": "Audio",
+        "condition": "New",
+        "price": 17,
+        "photos": [
+          "assets/catalog/32.svg"
+        ],
+        "subtext": "40 mm drivers, 3.5 mm",
+        "dimensions": "18 × 16 × 8 cm",
+        "color": "Black",
+        "maker": "Acme Corp.",
+        "weight_label": "0.2 kg",
+        "bg_hex": "#E6F0F5",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "32",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$17",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Audio",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "40 mm drivers, 3.5 mm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "18 × 16 × 8 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.2 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Black",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "33",
+      "name": "Acme USB Microphone",
+      "gas": "Audio",
+      "condition": "New",
+      "price": 55,
+      "page": "/product/acme-usb-microphone",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "33",
+        "slug": "acme-usb-microphone",
+        "name": "Acme USB Microphone",
+        "category": "Audio",
+        "condition": "New",
+        "price": 55,
+        "photos": [
+          "assets/catalog/33.svg"
+        ],
+        "subtext": "cardioid, 48 kHz",
+        "dimensions": "6 × 6 × 18 cm",
+        "color": "Black",
+        "maker": "Acme Corp.",
+        "weight_label": "0.4 kg",
+        "bg_hex": "#E6F0F5",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "33",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$55",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Audio",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "cardioid, 48 kHz",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "6 × 6 × 18 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.4 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Black",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "34",
+      "name": "Acme Clock Radio",
+      "gas": "Audio",
+      "condition": "New",
+      "price": 28,
+      "page": "/product/acme-clock-radio",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "34",
+        "slug": "acme-clock-radio",
+        "name": "Acme Clock Radio",
+        "category": "Audio",
+        "condition": "New",
+        "price": 28,
+        "photos": [
+          "assets/catalog/34.svg"
+        ],
+        "subtext": "FM, dual alarm",
+        "dimensions": "15 × 9 × 7 cm",
+        "color": "White",
+        "maker": "Acme Corp.",
+        "weight_label": "0.4 kg",
+        "bg_hex": "#E6F0F5",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "34",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$28",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Audio",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "FM, dual alarm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "15 × 9 × 7 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.4 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "White",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "35",
+      "name": "Acme Earbuds Case Charger",
+      "gas": "Audio",
+      "condition": "Refurbished",
+      "price": 11,
+      "page": "/product/acme-earbuds-case-charger",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "35",
+        "slug": "acme-earbuds-case-charger",
+        "name": "Acme Earbuds Case Charger",
+        "category": "Audio",
+        "condition": "Refurbished",
+        "price": 11,
+        "photos": [
+          "assets/catalog/35.svg"
+        ],
+        "subtext": "USB-C, 5 W",
+        "dimensions": "7 × 5 × 3 cm",
+        "color": "White",
+        "maker": "Acme Corp.",
+        "weight_label": "0.05 kg",
+        "bg_hex": "#E6F0F5",
+        "warranty": "12 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "35",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$11",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Audio",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "Refurbished",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "USB-C, 5 W",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "7 × 5 × 3 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "0.05 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "White",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "12 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "sku": "36",
+      "name": "Acme Bookshelf Speakers (pair)",
+      "gas": "Audio",
+      "condition": "New",
+      "price": 133,
+      "page": "/product/acme-bookshelf-speakers-pair",
+      "revision": 1,
+      "poster_stale": false,
+      "drift": false,
+      "item": {
+        "sku": "36",
+        "slug": "acme-bookshelf-speakers-pair",
+        "name": "Acme Bookshelf Speakers (pair)",
+        "category": "Audio",
+        "condition": "New",
+        "price": 133,
+        "photos": [
+          "assets/catalog/36.svg"
+        ],
+        "subtext": "2 × 20 W, Bluetooth",
+        "dimensions": "15 × 20 × 25 cm",
+        "color": "Walnut",
+        "maker": "Acme Corp.",
+        "weight_label": "4.8 kg",
+        "bg_hex": "#E6F0F5",
+        "warranty": "24 months"
+      },
+      "specs": [
+        {
+          "field": "article",
+          "label": "Article",
+          "labels": {
+            "ru": "Артикул"
+          },
+          "value": "36",
+          "tech": false,
+          "locked": true,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "price",
+          "label": "Price",
+          "labels": {
+            "ru": "Цена"
+          },
+          "value": "$133",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": true,
+          "group": "main",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "labels": {
+            "ru": "Категория"
+          },
+          "value": "Audio",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "condition_display",
+          "label": "Condition",
+          "labels": {
+            "ru": "Состояние"
+          },
+          "value": "New",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "maker",
+          "label": "Maker",
+          "labels": {
+            "ru": "Производитель"
+          },
+          "value": "Acme Corp.",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "specs",
+          "label": "Key specs",
+          "labels": {
+            "ru": "Основные параметры"
+          },
+          "value": "2 × 20 W, Bluetooth",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "labels": {
+            "ru": "Габариты"
+          },
+          "value": "15 × 20 × 25 cm",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "weight_label",
+          "label": "Weight",
+          "labels": {
+            "ru": "Масса"
+          },
+          "value": "4.8 kg",
+          "tech": true,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "color",
+          "label": "Colour",
+          "labels": {
+            "ru": "Цвет"
+          },
+          "value": "Walnut",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        },
+        {
+          "field": "warranty",
+          "label": "Warranty",
+          "labels": {
+            "ru": "Гарантия"
+          },
+          "value": "24 months",
+          "tech": false,
+          "locked": false,
+          "numeric_for_drawing": false,
+          "price": false,
+          "group": "specs",
+          "source": "synthetic Acme Store demo data",
+          "status": "confirmed"
+        }
+      ]
+    }
+  ]
+}

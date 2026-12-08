@@ -1,0 +1,18 @@
+{
+  "$id": "https://ua.invalid/schema/page-write-1.1.0.json",
+  "title": "Page write v1.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "slug", "body"],
+  "properties": {
+    "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "slug": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "body": { "type": "string", "maxLength": 20000, "pattern": "^[^<]*$" },
+    "summary": { "type": "string", "maxLength": 280, "pattern": "^[^<]*$" }
+  }
+}

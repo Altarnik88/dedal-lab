@@ -1,0 +1,17 @@
+{
+  "$id": "https://ua.invalid/schema/template-version-1.7.0.json",
+  "title": "TemplateVersion",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "template_id", "number", "status"],
+  "properties": {
+    "id": { "type": "string" },
+    "template_id": { "type": "string" },
+    "number": { "type": "integer" },
+    "status": { "type": "string" },
+    "layout": { "type": "object" },
+    "schema": { "type": "object" },
+    "speed": { "type": "object" },
+    "published_over_budget": { "type": "boolean" }
+  }
+}

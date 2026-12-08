@@ -1,0 +1,20 @@
+[package]
+name = "conformance"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[dependencies]
+adapter-protocol = { path = "../adapter-protocol" }
+site-rust = { path = "../site-rust" }
+tokio.workspace = true
+
+[dev-dependencies]
+adapter-client = { path = "../adapter-client" }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp"] }
+serde_json.workspace = true
+uuid.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,14 @@
+{
+  "$id": "https://ua.invalid/schema/design-token-1.7.0.json",
+  "title": "DesignToken",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "group", "value"],
+  "properties": {
+    "name": { "type": "string" },
+    "group": { "type": "string" },
+    "value": { "type": "string" },
+    "note": { "type": "string" },
+    "role": { "type": "string" }
+  }
+}

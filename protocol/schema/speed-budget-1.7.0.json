@@ -1,0 +1,17 @@
+{
+  "$id": "https://ua.invalid/schema/speed-budget-1.7.0.json",
+  "title": "SpeedBudget",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["scope", "page_kb", "font_kb", "css_kb", "lcp_ms"],
+  "properties": {
+    "scope": { "type": "string" },
+    "page_kb": { "type": "integer" },
+    "font_kb": { "type": "integer" },
+    "css_kb": { "type": "integer" },
+    "lcp_ms": { "type": "integer" },
+    "good_kb": { "type": "integer" },
+    "heavy_kb": { "type": "integer" },
+    "template_id": { "type": "string" }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "protocol": "1.6.0",
+  "module": {
+    "id": "catalog",
+    "title": "Products",
+    "capability": "catalog.read"
+  },
+  "capabilities": [
+    "catalog.read",
+    "catalog.draft",
+    "catalog.publish",
+    "catalog.price",
+    "catalog.unlock",
+    "catalog.rollback"
+  ],
+  "items": [
+    {
+      "sku": "03",
+      "name": "Acme Hand Blender 600 W",
+      "gas": "Kitchen",
+      "condition": "New",
+      "price": 39
+    },
+    {
+      "sku": "04",
+      "name": "Acme Coffee Grinder",
+      "gas": "Kitchen",
+      "condition": "New",
+      "price": 2790
+    },
+    {
+      "sku": "13",
+      "name": "Acme LED Desk Lamp",
+      "gas": "Lighting",
+      "condition": "New",
+      "price": 3290
+    }
+  ],
+  "draft_text_without_source": {
+    "base_revision": 1,
+    "fields": {
+      "kit": {
+        "value": "Grinder, cleaning brush"
+      }
+    }
+  },
+  "draft_text_with_source": {
+    "base_revision": 1,
+    "fields": {
+      "kit": {
+        "value": "Grinder, cleaning brush",
+        "source": "box photo, 21.11"
+      }
+    }
+  },
+  "preview_price_row_label": "Price"
+}

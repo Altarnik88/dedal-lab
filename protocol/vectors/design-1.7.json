@@ -1,0 +1,15 @@
+{
+  "protocol": "1.7.0",
+  "contrast": {
+    "min_text_ratio": 4.5,
+    "muted_on_white": { "fg": "#666666", "bg": "#FFFFFF", "ratio": 5.74 },
+    "ink_on_white": { "fg": "#141413", "bg": "#FFFFFF", "ratio": 18.43 },
+    "brass_on_white": { "fg": "#C89B3C", "bg": "#FFFFFF", "ratio": 2.56, "allowed_as_text": false },
+    "ink_on_brass": { "fg": "#141413", "bg": "#C89B3C", "ratio": 7.21 }
+  },
+  "builtin_fonts": [
+    { "family": "Manrope", "license": "OFL-1.1" },
+    { "family": "IBM Plex Mono", "license": "OFL-1.1" },
+    { "family": "Unbounded", "license": "OFL-1.1" }
+  ]
+}

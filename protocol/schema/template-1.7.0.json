@@ -1,0 +1,18 @@
+{
+  "$id": "https://ua.invalid/schema/template-1.7.0.json",
+  "title": "Template",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "name", "origin"],
+  "properties": {
+    "id": { "type": "string" },
+    "kind": { "type": "string" },
+    "name": { "type": "string" },
+    "origin": { "type": "string" },
+    "parent_id": { "type": "string" },
+    "applied": { "type": "string" },
+    "inherits": { "type": "string" },
+    "live": { "type": "string" },
+    "draft_label": { "type": "string" }
+  }
+}

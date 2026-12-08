@@ -1,0 +1,18 @@
+{
+  "version": "ua-sig-v2",
+  "key_id": "key-1",
+  "secret_hex": "1111111111111111111111111111111111111111111111111111111111111111",
+  "issued_at": 1700000000,
+  "expires_at": 1700000060,
+  "nonce": "nonce-1",
+  "actor": "demo-owner",
+  "capability": "page.read",
+  "method": "GET",
+  "authority": "https://adapter.example:443",
+  "path_and_query": "/v1/pages",
+  "idempotency_key": "",
+  "body_hex": "",
+  "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "signature": "f68c5345b62540b5d5003fde2b1d2b90d6dda5cf0f7a45d7936216a679cbb59f",
+  "rejects_v1_signature": "337cf3154dcd8feabafc04ec1c1fc328d27099c9e46ee3b882fb46010a973cea"
+}

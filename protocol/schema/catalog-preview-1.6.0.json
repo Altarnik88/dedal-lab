@@ -1,0 +1,33 @@
+{
+  "$id": "https://ua.invalid/schema/catalog-preview-1.6.0.json",
+  "title": "CatalogPreview",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["sku", "name", "rows", "pages"],
+  "properties": {
+    "sku": { "type": "string" },
+    "name": { "type": "string" },
+    "rows": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/row" }
+    },
+    "pages": { "type": "array", "items": { "type": "string" } }
+  },
+  "$defs": {
+    "row": {
+      "title": "CatalogPreviewRow",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["field", "label", "before", "after"],
+      "properties": {
+        "field": { "type": "string" },
+        "label": { "type": "string" },
+        "labels": { "type": "object", "additionalProperties": { "type": "string" } },
+        "label_ru": { "type": "string" },
+        "before": { "type": "string" },
+        "after": { "type": "string" },
+        "source": { "type": "string" }
+      }
+    }
+  }
+}
