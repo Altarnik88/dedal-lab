@@ -6,7 +6,7 @@ Do not open a public issue for a security problem.
 
 Report it with GitHub private vulnerability reporting: open the **Security** tab of this repository and choose **Report a vulnerability**. The direct link is `https://github.com/Altarnik88/dedal-lab/security/advisories/new`.
 
-Private vulnerability reporting is enabled on this repository. There is no email address for security reports: use the link above.
+There is no email address for security reports. GitHub offers private vulnerability reporting for public repositories only, so this channel is switched on when the repository is published; until then the link above does not open.
 
 Please include:
 
