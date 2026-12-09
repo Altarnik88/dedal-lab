@@ -50,8 +50,8 @@ pub struct OauthProvider {
     pub redirect_uri: String,
 }
 
-pub const YANDEX_SECRET_FILE: &str = "/etc/universal-site-admin/secrets/yandex_client_secret";
-pub const GOOGLE_SECRET_FILE: &str = "/etc/universal-site-admin/secrets/google_client_secret";
+pub const YANDEX_SECRET_FILE: &str = "/etc/dedal-lab/secrets/yandex_client_secret";
+pub const GOOGLE_SECRET_FILE: &str = "/etc/dedal-lab/secrets/google_client_secret";
 
 #[derive(Debug)]
 pub enum OauthConfigError {

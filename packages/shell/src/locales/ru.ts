@@ -60,7 +60,7 @@ export const ru = {
   "auth.totp.hint": "Введите 6 цифр.",
   "auth.totp.off": "Код из приложения. Не подключено",
   "bar.label": "Действия экрана",
-  "brand.name": "Админка сайта",
+  "brand.name": "Дедал Лаб",
   "common.nothingFound": "Ничего не найдено.",
   "common.nothingFound2": "Ничего не нашлось.",
   "common.offline": "Нет связи",

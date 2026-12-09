@@ -9,7 +9,7 @@ pnpm install --frozen-lockfile
 pnpm --filter @ua/shell build
 ```
 
-Put the `admin-bff` and `ua-staff-bootstrap` binaries in `/opt/universal-site-admin/bin/` and the shell build in `/var/www/admin-shell/`. Run as a system user without a shell (`ua-admin` below). The database is `ua_admin`, owned by that role, with peer authentication.
+Put the `admin-bff` and `ua-staff-bootstrap` binaries in `/opt/dedal-lab/bin/` and the shell build in `/var/www/admin-shell/`. Run as a system user without a shell (`ua-admin` below). The database is `ua_admin`, owned by that role, with peer authentication.
 
 A database created by a binary from before the published migration baseline (commit `2855d08` and earlier on this branch, when `0007` still used a different column name) will fail to start with `migrations: VersionMismatch(7)`. Recreate that database. Do not apply this branch's migrations to a production database that was not created from this baseline.
 
@@ -25,15 +25,15 @@ Variables: `docs/ops/admin-bff.production.env.example`. The adapter contract: `d
 ```
 [Service]
 User=ua-admin
-EnvironmentFile=/etc/universal-site-admin/admin-bff.env
-EnvironmentFile=/etc/universal-site-admin/secrets/admin-bff.env
-ExecStart=/opt/universal-site-admin/bin/admin-bff
+EnvironmentFile=/etc/dedal-lab/admin-bff.env
+EnvironmentFile=/etc/dedal-lab/secrets/admin-bff.env
+ExecStart=/opt/dedal-lab/bin/admin-bff
 Restart=on-failure
 NoNewPrivileges=yes
 ProtectSystem=strict
 ProtectHome=yes
 PrivateTmp=yes
-ReadOnlyPaths=/etc/universal-site-admin
+ReadOnlyPaths=/etc/dedal-lab
 ```
 
 First owner: `ua-staff-bootstrap --login ... --password-file ... --sink-dir ...`. With OAuth configured, link the owner with `ua-staff-bootstrap link-owner --provider yandex|google --sink-dir ...`. The file `owner-link.txt` in the sink has mode 0600. The database stores only an HMAC hash; the token never reaches the log.

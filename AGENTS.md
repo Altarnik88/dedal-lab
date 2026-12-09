@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repository is a universal site admin. It talks to a site only through an adapter (`docs/adapters.md`). Keep site-specific auth, orders, reviews, and purchase policy in the adapter, not in this tree.
+This repository is Dedal Lab, an admin panel for websites and shops. It talks to a site only through an adapter (`docs/adapters.md`). Keep site-specific auth, orders, reviews, and purchase policy in the adapter, not in this tree.
 
 ## What is authoritative
 

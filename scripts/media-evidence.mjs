@@ -7,7 +7,7 @@ import { mkdtempSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { chromium } from "playwright";
-import { LOCALE, artifactsDir, pinLocale, tr } from "./lib/evidence.mjs";
+import { LOCALE, artifactsDir, pinLocale, tr, openNav, waitForShell } from "./lib/evidence.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const jpegPath = path.join(root, "fixtures/synthetic/tiny.jpg");
@@ -142,11 +142,11 @@ async function runFixture(kind) {
     const code = await readCodeFor(sink, "demo-owner");
     await page.fill("input[name=code]", code);
     await page.getByRole("button", { name: tr("Войти") }).click();
-    await page.getByRole("button", { name: tr("Медиа") }).waitFor();
+    await waitForShell(page);
     if (urls.some((url) => url.includes("/assets/media-"))) {
       throw new Error(`${kind} loaded the media chunk before it was opened`);
     }
-    await page.getByRole("button", { name: tr("Медиа") }).click();
+    await openNav(page, "media");
     await page.locator("input[type=file]").setInputFiles(jpegPath);
     await page.getByRole("button", { name: tr("Загрузить") }).click();
     await page.getByText(tr("Сохранено")).waitFor();
@@ -154,13 +154,13 @@ async function runFixture(kind) {
     if (urls.some((url) => url.includes("/assets/media-")) === false) {
       throw new Error(`${kind} did not request the media chunk after open`);
     }
-    await page.locator("select").selectOption("thumb");
+    await page.locator("select:not(.locale-switch)").selectOption("thumb");
     await page.locator("input[name=crop-x]").fill("0");
     await page.locator("input[name=crop-y]").fill("0");
     await page.locator("input[name=crop-w]").fill("1");
     await page.locator("input[name=crop-h]").fill("1");
-    await page.getByRole("button", { name: tr("Производная") }).click();
-    await page.getByText(tr("Готово thumb")).waitFor();
+    await page.getByRole("button", { name: tr("Сделать кадр") }).click();
+    await page.getByText(/Готово: миниатюра|Ready: thumbnail/).waitFor();
     await page.getByRole("button", { name: tr("В архив") }).click();
     await page.getByText(tr("В архиве")).waitFor();
     await page.getByRole("button", { name: tr("В архив") }).waitFor({ state: "detached" });

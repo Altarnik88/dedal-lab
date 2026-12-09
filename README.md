@@ -153,10 +153,6 @@ None of these is in the code today. They will be tracked as GitHub milestones.
 
 **No independent security audit has been done.** The checks above are the project's own tests. Read [docs/trust-model.md](docs/trust-model.md) for the full model. To report a vulnerability, follow [SECURITY.md](SECURITY.md).
 
-## Built with Grok
-
-The code base was written with AI coding agents. The instructions the agents work from are in [AGENTS.md](AGENTS.md).
-
 ## Contributing
 
 Bug reports, fixes and new adapters are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first. Changes are listed in [CHANGELOG.md](CHANGELOG.md). Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).

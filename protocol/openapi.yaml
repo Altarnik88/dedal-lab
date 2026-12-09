@@ -1,6 +1,6 @@
 openapi: 3.1.0
 info:
-  title: Universal site admin adapter
+  title: Dedal Lab adapter
   version: 1.7.0
   description: >
     Versioned adapter protocol. JSON Schema files under protocol/schema are the

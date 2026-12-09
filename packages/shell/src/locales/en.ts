@@ -60,7 +60,7 @@ export const en = {
   "auth.totp.hint": "Enter 6 digits.",
   "auth.totp.off": "Authenticator code. Not set up",
   "bar.label": "Screen actions",
-  "brand.name": "Site Admin",
+  "brand.name": "Dedal Lab",
   "common.nothingFound": "Nothing found.",
   "common.nothingFound2": "Nothing found.",
   "common.offline": "No connection",

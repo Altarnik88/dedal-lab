@@ -10,6 +10,6 @@ describe("brand label", () => {
 
   it("falls back to the admin's product name when the store has none", () => {
     setStore({ name: "   " });
-    expect(storeLabel()).toBe("Site Admin");
+    expect(storeLabel()).toBe("Dedal Lab");
   });
 });
