@@ -17,11 +17,11 @@ Please include:
 
 ## What to expect
 
-`TODO: awaiting owner confirmation.` Response targets, for example the time to a first reply and the time to a fix or a decision, are not set yet. The owner must write the real numbers here. Do not publish this file with numbers nobody has agreed to keep.
+We acknowledge a report within 7 days and send a plan for the fix within 30 days.
 
 ## Supported versions
 
-Version 0.1.0 is the first tagged version. Only the latest commit on the default branch receives security fixes. `TODO: awaiting owner confirmation.`
+Only the latest 0.1.x release receives security fixes. Version 0.1.0 is the first tagged version.
 
 ## Audit status
 

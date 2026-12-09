@@ -6,7 +6,7 @@ import { mkdtempSync, readFileSync, existsSync, mkdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { chromium } from "playwright";
-import { LOCALE, artifactsDir, pinLocale, tr } from "./lib/evidence.mjs";
+import { LOCALE, artifactsDir, pinLocale, tr, navHas, openNav, waitForShell } from "./lib/evidence.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const dist = path.join(root, "packages/shell/dist");
@@ -73,7 +73,7 @@ async function login(page, origin, sink) {
   await page.getByRole("button", { name: tr("Запросить код") }).click();
   await page.fill("input[name=code]", await readCodeFor(sink, "demo-owner"));
   await page.getByRole("button", { name: tr("Войти") }).click();
-  await page.getByRole("button", { name: tr("Страницы") }).waitFor();
+  await waitForShell(page);
 }
 
 async function withStack(kind, protocol, httpsPort, run) {
@@ -178,8 +178,8 @@ async function runQueue(kind) {
     if (first.status !== 201 || second.status !== 201) throw new Error(`${kind} submit ${first.status} ${second.status}`);
     const before = await page.evaluate(async () => (await fetch("/api/moderation/items")).json());
     if (before.items.length !== 2) throw new Error(`${kind} stored ${before.items.length}`);
-    await page.getByRole("button", { name: tr("Очередь") }).click();
-    await page.getByRole("heading", { name: tr("Очередь") }).waitFor();
+    await openNav(page, "moderation");
+    await page.getByRole("heading", { name: tr("Отзывы") }).waitFor();
     if (!urls.some((url) => url.includes("moderation"))) throw new Error(`${kind} moderation chunk was not requested`);
     const seen = new Set();
     seen.add((await page.locator(".ua-item").innerText()).trim());
@@ -208,7 +208,7 @@ async function runHidden(kind) {
     const urls = [];
     page.on("request", (item) => urls.push(item.url()));
     await login(page, origin, sink);
-    if (await page.getByRole("button", { name: tr("Очередь") }).count() !== 0) throw new Error(`${kind} showed the queue on protocol 1.4`);
+    if (await navHas(page, "moderation")) throw new Error(`${kind} showed the queue on protocol 1.4`);
     if (urls.some((url) => url.includes("moderation"))) throw new Error(`${kind} requested the moderation chunk`);
     console.log(`${kind} ua4_n03_v14_fixture_hides_moderation`);
   });

@@ -6,7 +6,7 @@ import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { chromium } from "playwright";
-import { LOCALE, artifactsDir, pinLocale, tr } from "./lib/evidence.mjs";
+import { LOCALE, artifactsDir, pinLocale, tr, navHas, openNav, waitForShell } from "./lib/evidence.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const outDir = artifactsDir();
@@ -136,14 +136,15 @@ await page.getByRole("button", { name: tr("Запросить код") }).click(
 const viewerCode = await readCodeFor("demo-viewer");
 await page.fill("input[name=code]", viewerCode);
 await page.getByRole("button", { name: tr("Войти") }).click();
-await page.getByRole("button", { name: tr("Страницы") }).waitFor();
+await waitForShell(page);
+if (!(await navHas(page, "pages"))) throw new Error("viewer has no Pages section");
 if (beforePages() !== before) throw new Error("pages chunk loaded before the module was opened");
 const startupBytes = requests.filter((item) => item.beforePages).reduce((sum, item) => sum + item.url.length, 0);
 void startupBytes;
 pagesOpened = true;
-await page.getByRole("button", { name: tr("Страницы") }).click();
+await openNav(page, "pages");
 await page.getByRole("button", { name: tr("Попросить черновик") }).click();
-await page.getByText(tr("Сервер отказал")).waitFor();
+await page.getByText(/Сервер отказал|The server refused/).waitFor();
 const cookies = await context.cookies("https://127.0.0.1:8443/");
 const session = cookies.find((cookie) => cookie.name === "__Host-ua_session");
 if (!session) throw new Error("browser did not store __Host-ua_session over HTTPS");
@@ -169,7 +170,7 @@ await page.getByRole("button", { name: tr("Запросить код") }).click(
 const ownerCode = await readCodeFor("demo-owner");
 await page.fill("input[name=code]", ownerCode);
 await page.getByRole("button", { name: tr("Войти") }).click();
-await page.getByRole("button", { name: tr("Страницы") }).click();
+await openNav(page, "pages");
 await page.getByRole("button", { name: tr("Новый черновик") }).click();
 await page.locator("input").nth(0).fill("Конфликт");
 await page.locator("input").nth(1).fill("konflikt");
@@ -192,7 +193,7 @@ await page.evaluate(async () => {
   });
 });
 await publish.click();
-await page.getByText(tr("Конфликт записи")).waitFor();
+await page.getByText(/Конфликт записи|Write conflict/).waitFor();
 await shot("conflict", 1440);
 await shot("conflict", 390);
 

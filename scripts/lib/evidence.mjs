@@ -65,3 +65,63 @@ export function tr(ruText) {
 export function pinLocale(page) {
   return page.addInitScript((locale) => localStorage.setItem("ua-locale", locale), LOCALE);
 }
+
+
+/**
+ * Navigation in the storefront-style header. Sections are top links (from 1100 px wide) or, on narrower
+ * screens and for sections that have no top link, entries of the Menu drawer (a button .head-menu that
+ * opens #site-menu, which holds #site-nav [data-nav=<key>]). Every helper takes the section key
+ * ("pages", "media", "document", ...), so it does not depend on the label or the language.
+ */
+const menuButton = (page) => page.locator(".site-head .head-menu");
+const menuOpen = async (page) => (await menuButton(page).getAttribute("aria-expanded")) === "true";
+
+export async function openMenu(page) {
+  if (!(await menuOpen(page))) {
+    await menuButton(page).click();
+    await page.locator("#site-menu #site-nav").waitFor({ state: "visible" });
+  }
+}
+
+export async function closeMenu(page) {
+  if (await menuOpen(page)) {
+    await page.keyboard.press("Escape");
+    await page.waitForTimeout(300);
+  }
+}
+
+/** Wait until the signed-in shell is on screen. */
+export async function waitForShell(page) {
+  await menuButton(page).waitFor();
+}
+
+/** Open a section by its key: the top link when it is shown, otherwise through the Menu drawer. */
+export async function openNav(page, key) {
+  await waitForShell(page);
+  const top = page.locator('.site-head .top-link[data-top="' + key + '"]');
+  if (await top.isVisible().catch(() => false)) {
+    await closeMenu(page);
+    await top.click();
+  } else {
+    await openMenu(page);
+    await page.locator('#site-nav [data-nav="' + key + '"]').click();
+  }
+  await page.waitForTimeout(500);
+}
+
+/** True when the signed-in user has this section in the navigation (top link or Menu drawer). */
+export async function navHas(page, key) {
+  await waitForShell(page);
+  await openMenu(page);
+  const n = await page.locator('#site-nav [data-nav="' + key + '"]').count();
+  await closeMenu(page);
+  return n > 0;
+}
+
+/** The Articles section opens on a list of articles. Start a new one when the editor is not open yet. */
+export async function openNewArticle(page) {
+  const surface = page.locator(".ua-surface");
+  if (await surface.isVisible().catch(() => false)) return;
+  await page.getByRole("button", { name: /^(Новая статья|New article)$/ }).click();
+  await surface.waitFor();
+}

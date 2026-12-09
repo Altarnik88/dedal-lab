@@ -7,7 +7,7 @@ import { mkdtempSync, readFileSync, readdirSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { chromium } from "playwright";
-import { LOCALE, artifactsDir, pinLocale, tr } from "./lib/evidence.mjs";
+import { LOCALE, artifactsDir, pinLocale, tr, openNav } from "./lib/evidence.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const dist = path.join(root, "packages/shell/dist");
@@ -127,14 +127,14 @@ try {
   const code = await readCode(sink);
   await page.fill("input[name=code]", code);
   await page.getByRole("button", { name: tr("Войти") }).click();
-  await page.getByRole("button", { name: tr("Страницы") }).click();
+  await openNav(page, "pages");
   await page.getByRole("button", { name: tr("Новый черновик") }).click();
   const slug = `retry-${Date.now().toString(36)}`;
   await page.locator("input").nth(0).fill("Повтор");
   await page.locator("input").nth(1).fill(slug);
   await page.locator("textarea").fill("тот же текст");
   await page.getByRole("button", { name: tr("Сохранить черновик") }).click();
-  await page.getByText(tr("Не подтверждено")).waitFor();
+  await page.getByText(/Не подтверждено|Not confirmed/).waitFor();
   if (saves.length !== 1 || saves[0].status !== 503) {
     throw new Error(`first save ${JSON.stringify(saves)}`);
   }

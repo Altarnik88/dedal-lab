@@ -6,7 +6,7 @@ import { mkdtempSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { chromium } from "playwright";
-import { LOCALE, artifactsDir, pinLocale, tr } from "./lib/evidence.mjs";
+import { LOCALE, artifactsDir, pinLocale, tr, navHas, openNav, openNewArticle, waitForShell } from "./lib/evidence.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const jpegPath = path.join(root, "fixtures/synthetic/tiny.jpg");
@@ -69,7 +69,7 @@ async function assertInvalidFields(page, pageId, slug) {
     await page.evaluate(({ id, revision, slug: pageSlug, blocks }) => {
       sessionStorage.setItem("ua-document-draft", JSON.stringify({ pageId: id, revision, title: "Документ", slug: pageSlug, blocks }));
     }, { id: pageId, revision: before.revision, slug, blocks: item.blocks });
-    await page.getByRole("button", { name: tr("Документ") }).click();
+    await openNav(page, "document");
     await page.getByText(tr("Неподдерживаемое содержимое")).waitFor();
     await new Promise((resolve) => setTimeout(resolve, 700));
     page.off("request", onRequest);
@@ -198,19 +198,19 @@ async function runEditor(kind) {
     });
     await page.goto(stack.origin + "/");
     await login(page, stack.origin, stack.sink, "demo-owner");
-    await page.getByRole("button", { name: tr("Медиа"), exact: true }).click();
+    await openNav(page, "media");
     await page.locator("input[type=file]").setInputFiles(jpegPath);
     await page.getByRole("button", { name: tr("Загрузить") }).click();
     await page.getByText(tr("Сохранено")).waitFor();
-    await page.locator("select").first().selectOption("content");
+    await page.locator("select:not(.locale-switch)").selectOption("content");
     await page.locator("input[name=crop-x]").fill("0");
     await page.locator("input[name=crop-y]").fill("0");
     await page.locator("input[name=crop-w]").fill("1");
     await page.locator("input[name=crop-h]").fill("1");
-    await page.getByRole("button", { name: tr("Производная") }).click();
-    await page.getByText(tr("Готово content")).waitFor();
-    await page.getByRole("button", { name: tr("Документ") }).click();
-    await page.locator(".ua-surface").waitFor();
+    await page.getByRole("button", { name: tr("Сделать кадр") }).click();
+    await page.getByText(/Готово: в тексте|Ready: in text/).waitFor();
+    await openNav(page, "document");
+    await openNewArticle(page);
     const slug = `lex-${kind}`;
     await page.locator("label", { hasText: tr("Адрес") }).locator("input").fill(slug);
     await page.locator(".ua-surface").click();
@@ -243,10 +243,11 @@ async function runEditor(kind) {
     const tocHref = await page.locator(".ua-toc a").first().getAttribute("href");
     if (tocHref !== "#h-0") throw new Error(`${kind} ua3b_p05 href ${tocHref}`);
     console.log(`${kind} ua3b_p05_toc_preview_matches_server_headings`);
-    await page.getByRole("button", { name: tr("Видео") }).click();
+    await page.getByRole("button", { name: /^(Ролик|Video)$/ }).click();
     await page.locator(`input[aria-label='${tr("Идентификатор видео")}']`).fill("dQw4w9WgXcQ");
     await page.getByRole("button", { name: tr("Проверить") }).click();
     await page.locator(".ua-status", { hasText: tr("Проверено") }).waitFor();
+    await page.locator(".ua-video").first().scrollIntoViewIfNeeded().catch(() => {});
     await page.locator(".ua-video").getByRole("button", { name: tr("Проиграть ролик") }).click({ force: true });
     const frame = await page.locator(".ua-video iframe").getAttribute("src");
     if (!frame || !frame.startsWith("https://www.youtube-nocookie.com/embed/")) throw new Error(`${kind} ua3b_p04 src ${frame}`);
@@ -254,6 +255,7 @@ async function runEditor(kind) {
     await page.locator(`input[aria-label='${tr("Идентификатор видео")}']`).fill("-123_456");
     await page.locator(".ua-status").evaluate((element) => { element.textContent = ""; });
     await page.getByRole("button", { name: tr("Проверить") }).click();
+    await page.locator(".ua-video").first().scrollIntoViewIfNeeded().catch(() => {});
     await page.locator(".ua-video").getByRole("button", { name: tr("Проиграть ролик") }).click({ force: true });
     await page.locator(".ua-video iframe[src^='https://vk.com/video_ext.php']").waitFor({ state: "attached" });
     const vkFrame = await page.locator(".ua-video iframe").getAttribute("src");
@@ -262,6 +264,7 @@ async function runEditor(kind) {
     await page.locator(`input[aria-label='${tr("Идентификатор видео")}']`).fill("0123456789abcdef0123456789abcdef");
     await page.locator(".ua-status").evaluate((element) => { element.textContent = ""; });
     await page.getByRole("button", { name: tr("Проверить") }).click();
+    await page.locator(".ua-video").first().scrollIntoViewIfNeeded().catch(() => {});
     await page.locator(".ua-video").getByRole("button", { name: tr("Проиграть ролик") }).click({ force: true });
     await page.locator(".ua-video iframe[src^='https://rutube.ru/play/embed/']").waitFor({ state: "attached" });
     const rutubeFrame = await page.locator(".ua-video iframe").getAttribute("src");
@@ -271,9 +274,11 @@ async function runEditor(kind) {
     console.log(`${kind} ua3b_p04_video_preview_uses_the_server_template`);
     await page.locator(`input[aria-label='${tr("Идентификатор видео")}']`).fill("javascript:alert(1)");
     await page.getByRole("button", { name: tr("Черновик") }).click();
-    await page.locator(".ua-status", { hasText: tr("Ошибка документа") }).waitFor();
+    await page.locator(".ua-status", { hasText: /Не сохранено|Not saved|Ошибка документа|Document error/ }).waitFor();
     const afterBad = await page.evaluate(async (id) => (await fetch(`/api/pages/${id}`)).json(), pageRow.id);
     if (JSON.stringify(afterBad.document).includes("javascript:")) throw new Error(`${kind} ua3b_n01 bad id was stored`);
+    // Put back a valid id: the rejected one stays in the editor and would block every later save.
+    await page.locator(`input[aria-label='${tr("Идентификатор видео")}']`).fill("dQw4w9WgXcQ");
     console.log(`${kind} ua3b_n01_unknown_node_refuses_save`);
     await page.getByRole("button", { name: tr("Изображение") }).click();
     const widthOptions = await page.locator(`select[aria-label='${tr("Ширина")}']`).locator("option").allTextContents();
@@ -375,8 +380,9 @@ async function runEditor(kind) {
       await page.context().clearCookies();
       const before = urls.length;
       await login(page, stack.origin, stack.sink, "demo-viewer");
-      await page.getByRole("button", { name: tr("Страницы") }).waitFor();
-      if (await page.getByRole("button", { name: tr("Документ") }).count()) throw new Error("viewer saw the document module");
+      await waitForShell(page);
+      if (!(await navHas(page, "pages"))) throw new Error("viewer has no Pages section");
+      if (await navHas(page, "document")) throw new Error("viewer saw the document module");
       if (urls.slice(before).some((url) => url.includes("/assets/editor-") || url.includes("lexical"))) throw new Error("viewer loaded the editor");
       console.log("ua3b_n03_viewer_does_not_load_the_editor");
     }
@@ -440,8 +446,9 @@ async function runHidden() {
     page.on("request", (item) => urls.push(item.url()));
     await page.goto(stack.origin + "/");
     await login(page, stack.origin, stack.sink, "demo-owner");
-    await page.getByRole("button", { name: tr("Страницы") }).waitFor();
-    if (await page.getByRole("button", { name: tr("Документ") }).count()) throw new Error("1.3 showed the document module");
+    await waitForShell(page);
+    if (!(await navHas(page, "pages"))) throw new Error("1.3 has no Pages section");
+    if (await navHas(page, "document")) throw new Error("1.3 showed the document module");
     if (urls.some((url) => url.includes("/assets/editor-") || url.includes("/assets/document-"))) throw new Error("1.3 loaded the editor");
     console.log("ua3b_n04_v13_does_not_load_the_editor");
   } finally {

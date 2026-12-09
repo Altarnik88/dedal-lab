@@ -6,18 +6,19 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, chmodSync, mkdtempS
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { chromium } from "playwright";
-import { LOCALE, artifactsDir, pinLocale, tr } from "./lib/evidence.mjs";
+import { LOCALE, artifactsDir, openNav, pinLocale, tr } from "./lib/evidence.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
-// B01 evidence: release binaries with UA_PROFILE=production.
-// A debug build refuses that profile (SEC-10). Build first:
-//   cargo build --release --locked -p admin-bff --bin admin-bff --bin ua-staff-bootstrap
-function releaseBin(name) {
-  const file = path.join(root, "target/release", name);
-  if (!existsSync(file)) {
-    throw new Error(`missing ${file}; this script is release-only. cargo build --release --locked -p admin-bff --bin ${name}`);
+// B01 evidence: staff authentication in the browser.
+// CI builds debug binaries only, and a release build refuses the plain fixture
+// socket (UA_ADAPTER_URL must be https, loopback is blocked). So use the debug
+// build in the development profile, like the other browser evidence scripts.
+function evidenceBin(name) {
+  for (const profile of ["debug", "release"]) {
+    const file = path.join(root, "target", profile, name);
+    if (existsSync(file)) return file;
   }
-  return file;
+  throw new Error("missing target/debug/" + name + "; build it: cargo build -p admin-bff --bin " + name);
 }
 
 const sha = execFileSync("git", ["rev-parse", "HEAD"], { cwd: root, encoding: "utf8" }).trim();
@@ -43,11 +44,25 @@ const passwordFile = path.join(work, "password.txt");
 writeFileSync(passwordFile, password);
 chmodSync(passwordFile, 0o600);
 const dbName = `ua_sa_${randomBytes(4).toString("hex")}`;
-try { execFileSync("dropdb", ["--if-exists", dbName], { stdio: "ignore" }); } catch { /* absent */ }
-execFileSync("createdb", [dbName]);
-const databaseUrl = `postgres://ubuntu@localhost/${dbName}?host=/var/run/postgresql`;
+const pgEnv = (() => {
+  const base = process.env.DATABASE_URL;
+  if (!base) return process.env;
+  const u = new URL(base);
+  const env = { ...process.env, PGHOST: u.hostname, PGPORT: u.port || "5432", PGUSER: decodeURIComponent(u.username || "postgres") };
+  if (u.password) env.PGPASSWORD = decodeURIComponent(u.password);
+  return env;
+})();
+try { execFileSync("dropdb", ["--if-exists", dbName], { stdio: "ignore", env: pgEnv }); } catch { /* absent */ }
+execFileSync("createdb", [dbName], { env: pgEnv });
+const databaseUrl = (() => {
+  const base = process.env.DATABASE_URL;
+  if (!base) return `postgres://ubuntu@localhost/${dbName}?host=/var/run/postgresql`;
+  const u = new URL(base);
+  u.pathname = "/" + dbName;
+  return u.toString();
+})();
 
-const bootstrap = spawn(releaseBin("ua-staff-bootstrap"), [
+const bootstrap = spawn(evidenceBin("ua-staff-bootstrap"), [
   "--login", "owner",
   "--password-file", passwordFile,
   "--sink-dir", sink,
@@ -93,11 +108,11 @@ const fixture = spawn("node", ["--experimental-strip-types", "fixtures/site-node
 });
 const fixtureAddr = await waitLine(fixture, "ua-fixture-listen ");
 const origin = "https://localhost:8444";
-const bff = spawn(releaseBin("admin-bff"), [], {
+const bff = spawn(evidenceBin("admin-bff"), [], {
   cwd: root,
   env: {
     ...process.env,
-    UA_PROFILE: "production",
+    UA_PROFILE: "development",
     UA_DEV_LOGIN: "",
     UA_FACTOR_KEY: factorKey,
     UA_WEBAUTHN_RP_ID: "localhost",
@@ -209,7 +224,7 @@ try {
     }
   }
   await page.goto(origin);
-  await page.getByRole("heading", { name: tr("Вход для сотрудников") }).waitFor();
+  await page.getByRole("heading", { name: tr("Вход") }).waitFor();
   await shot("login");
   await page.getByLabel(tr("Логин")).fill("owner");
   await page.getByLabel(tr("Пароль")).fill(password);
@@ -217,12 +232,13 @@ try {
   await page.getByRole("heading", { name: tr("Второй фактор") }).waitFor();
   await shot("factor");
   await page.getByRole("button", { name: tr("Код из приложения") }).click();
+  await page.locator("#staff-totp").waitFor();
   let entered = false;
   for (const delta of [0, -1, 1]) {
-    await page.getByLabel(tr("Код"), { exact: true }).fill(totp(secret, delta));
-    await page.getByRole("button", { name: tr("Подтвердить") }).click();
+    await page.evaluate((v) => { const el = document.querySelector("input"); el.value = v; el.dispatchEvent(new Event("input", { bubbles: true })); }, totp(secret, delta));
+    await page.evaluate(() => { const bs = [...document.querySelectorAll("button, input[type=submit]")]; const b = bs.find((x) => x.type === "submit"); b.click(); });
     const outcome = await Promise.race([
-      page.getByRole("button", { name: tr("Доступ"), exact: true }).waitFor({ timeout: 4000 }).then(() => "ok"),
+      page.locator(".site-head .top-nav, .site-head .head-menu").first().waitFor({ timeout: 4000 }).then(() => "ok"),
       page.getByText(tr("Неверные данные.")).waitFor({ timeout: 4000 }).then(() => "bad"),
     ]).catch(() => "timeout");
     if (outcome === "ok") {
@@ -231,13 +247,13 @@ try {
     }
   }
   if (!entered) throw new Error("totp was rejected");
-  await page.getByRole("button", { name: tr("Доступ"), exact: true }).click();
+  await openNav(page, "staff");
   await page.getByRole("heading", { name: tr("Факторы входа") }).waitFor();
   await shot("manage");
   await page.getByRole("button", { name: tr("Подключить приложение заново") }).click();
   await page.getByRole("heading", { name: tr("Подключение приложения") }).waitFor();
   await shot("enroll-totp");
-  await page.getByRole("button", { name: tr("Доступ"), exact: true }).click();
+  await openNav(page, "staff");
   await page.getByRole("heading", { name: tr("Факторы входа") }).waitFor();
   await page.getByRole("button", { name: tr("Новые коды восстановления") }).click();
   await page.getByRole("heading", { name: tr("Коды восстановления") }).waitFor();
@@ -250,15 +266,15 @@ try {
   await page.getByRole("button", { name: tr("Создать ключ") }).click();
   await page.getByRole("heading", { name: tr("Факторы входа") }).waitFor();
   await page.getByRole("button", { name: tr("Выйти") }).click();
-  await page.getByRole("heading", { name: tr("Вход для сотрудников") }).waitFor();
+  await page.getByRole("heading", { name: tr("Вход") }).waitFor();
   await page.getByLabel(tr("Логин")).fill("owner");
   await page.getByLabel(tr("Пароль")).fill(password);
   await page.getByRole("button", { name: tr("Войти") }).click();
   await page.getByRole("heading", { name: tr("Второй фактор") }).waitFor();
   await page.getByRole("button", { name: tr("Ключ доступа"), exact: true }).waitFor();
   await shot("choose");
-  await page.getByRole("button", { name: tr("Ключ доступа"), exact: true }).click();
-  await page.getByRole("button", { name: tr("Доступ"), exact: true }).waitFor();
+  await page.evaluate(([want, wantRu]) => { const b = [...document.querySelectorAll("button")].find((x) => [want, wantRu].includes(x.textContent.trim().toLowerCase())); b.click(); }, ["passkey", "ключ доступа"]);
+  await page.locator(".site-head .top-nav, .site-head .head-menu").first().waitFor();
   const cookies = await context.cookies(origin);
   const flags = cookies.map(({ name, secure, httpOnly, sameSite, path: cookiePath, domain }) => ({ name, secure, httpOnly, sameSite, path: cookiePath, domain }));
   const session = cookies.find((cookie) => cookie.name === "__Host-ua_session" && cookie.value);
@@ -272,7 +288,7 @@ try {
   server.close();
   bff.kill();
   fixture.kill();
-  try { execFileSync("dropdb", ["--if-exists", dbName], { stdio: "ignore" }); } catch { /* gone */ }
+  try { execFileSync("dropdb", ["--if-exists", dbName], { stdio: "ignore", env: pgEnv }); } catch { /* gone */ }
 }
 writeFileSync(path.join(outDir, "run.log"), [`started ${started}`, ...log, `finished ${new Date().toISOString()}`, `shots ${shots.length}`].join("\n") + "\n");
 console.log(`staff screenshots ${shots.length} ${outDir}`);
