@@ -1,21 +1,37 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark-1440.png">
+  <img src="docs/assets/hero-light-1440.png" alt="Dedal Lab shop home screen: waiting orders, catalog facts and collections, demo data" width="100%">
+</picture>
+
 # Dedal Lab
 
-An open-source admin panel for websites and shops. It talks to your site through a small signed HTTP protocol, so your database and your business rules stay in your own backend.
+**An open-source admin panel for websites and shops. Your database stays in your backend.**
+
+[Quick start](#quick-start) · [Connect your site](#connect-your-site) · [Features](#features) · [Architecture](#architecture) · [Security](#security-model) · English · [Русский](README.ru.md)
 
 [![CI](https://github.com/Altarnik88/dedal-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Altarnik88/dedal-lab/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-0.1.0-C89B3C.svg)](CHANGELOG.md)
+[![Rust](https://img.shields.io/badge/Rust-1.99-orange.svg)](rust-toolchain.toml)
+[![TypeScript](https://img.shields.io/badge/TypeScript-shell-3178C6.svg)](packages/shell)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791.svg)](compose.yaml)
 
-![Shop home screen of the admin: waiting orders, facts from the catalog and collections, dark theme, demo data](docs/screenshots/shop-dark-1440.png)
+</div>
+
+Dedal Lab gives the people who run a site a fast, readable place to work: products, orders, pages, media, design and reviews. It talks to your site through a small signed HTTP protocol, so your data and your business rules never leave your own backend.
 
 Version 0.1.0 is the first tagged version. No independent security audit has been done (see [Security model](#security-model)).
 
-## Why
+## Highlights
 
-- **Bring your own backend.** The admin never opens your database. It calls an adapter, a small HTTP service next to your site. The repository has two reference adapters: one on PostgreSQL and one on JSON files.
+- **Bring your own backend.** The admin never opens your database. It calls an adapter, a small HTTP service next to your site. Two reference adapters are included: PostgreSQL and JSON files.
 - **Staff sign-in is built in.** Password plus TOTP, or passkeys, with recovery codes. Yandex and Google OAuth are optional.
-- **Signed calls with a second permission check.** The admin signs every request to the adapter, and the adapter applies its own table of who may do what.
+- **Signed calls, second permission check.** The admin signs every request to the adapter, and the adapter applies its own table of who may do what.
 - **Screens for daily work.** Products, orders, pages and articles, media, design templates, review moderation, staff accounts.
-- **English and Russian interface.**
+- **Works on a phone.** Under 768 px a bottom bar holds search and the main action of the screen.
+- **Light and dark theme, English and Russian interface.**
 
 ## Quick start
 
@@ -27,44 +43,68 @@ cd dedal-lab
 docker compose up
 ```
 
-The first run builds the image from source (Rust and Node), so it takes much longer than later runs. The stack is ready when the log prints `ua-demo-ready`.
-
-Measured on a Linux machine with 8 cores and a cold Docker build cache: the first run takes about 2.5 minutes to the sign-in screen, almost all of it building the image; starting after the build takes about 6 seconds.
+The first run builds the image from source (Rust and Node), so it takes several minutes. The stack is ready when the log prints `ua-demo-ready`.
 
 1. Open <https://localhost:8443>. The demo uses a self-signed certificate, so the browser shows a warning. Accept it.
 2. The login field is filled with `demo-owner`. Press **Request code**, then **Sign in**. The demo fills in the one-time code for you.
 3. Open the demo storefront at <http://localhost:8081> to see the site the admin is editing.
 
-`demo-editor` and `demo-viewer` also exist, with fewer permissions.
+`demo-editor` and `demo-viewer` also exist, with fewer permissions. The demo data is a synthetic shop called Acme Store: 36 products in 6 categories and 10 orders in all 6 order statuses.
 
-The demo data is a synthetic shop called Acme Store: 36 products in 6 categories, each with its own drawing, and 10 orders across all 6 order statuses (New, In progress, Invoiced, Ready for pickup, Delivered, Cancelled).
+To stop the demo press `Ctrl+C`. To stop it and delete its database run `docker compose down -v`. If a port is taken, set `UA_HTTP_PORT`, `UA_HTTPS_PORT` or `UA_STOREFRONT_PORT`, for example `UA_HTTPS_PORT=9443 docker compose up`.
 
-To stop the demo, press `Ctrl+C`. To stop it and delete its database, run `docker compose down -v`.
-
-The demo is not a production setup. It runs a debug build with a one-time-code login instead of password and TOTP, and its PostgreSQL accepts connections without a password on the internal Docker network. Ports are bound to `127.0.0.1` only. The demo needs no configuration. `.env.example` lists the variables for the demo and for production.
-
-![Catalog as storefront poster cards with colour filters and search, demo data](docs/screenshots/products-light-1440.png)
+The demo is not a production setup. It runs a debug build with a one-time-code login instead of password and TOTP, and its PostgreSQL accepts connections without a password on the internal Docker network. Ports are bound to `127.0.0.1` only. `.env.example` lists the variables for the demo and for production.
 
 ## Screenshots
 
-All screenshots are taken from the demo stack (the real admin server and the Acme Store adapter), in the light and the dark theme.
+All screenshots come from the demo stack (the real admin server and the Acme Store adapter).
 
-| | |
+| Catalog as poster cards | Order drawer, dark theme |
 | --- | --- |
-| ![Sign-in screen with the store wordmark, light theme](docs/screenshots/sign-in-light-1440.png) | ![Order drawer with the status rail and one next step, dark theme](docs/screenshots/order-dark-1440.png) |
-| ![Find or do palette (Ctrl+K) over the shop screen, light theme](docs/screenshots/palette-light-1440.png) | ![Shop screen on a phone with the bottom bar, light theme](docs/screenshots/shop-light-390.png) |
-| ![Visual product card editor with the live product page, light theme](docs/screenshots/editor-light-1440.png) | ![Template gallery, light theme](docs/screenshots/templates-light-1440.png) |
-| ![Products on a phone, light theme](docs/screenshots/products-light-390.png) | ![Product card editor on a phone, dark theme](docs/screenshots/editor-dark-390.png) |
+| ![Catalog as storefront poster cards with colour filters and search](docs/assets/catalog-light-1440.png) | ![Order drawer with the status rail and one next step](docs/assets/order-dark-1440.png) |
+| **Visual product card editor** | **Find or do palette (Ctrl+K)** |
+| ![Visual product card editor with the live product page](docs/assets/editor-light-1440.png) | ![Find or do palette over the shop screen](docs/assets/palette-light-1440.png) |
 
-## Connect your own site
+On a phone (390 px wide):
+
+| Shop | Catalog | Order, dark | Editor |
+| --- | --- | --- | --- |
+| <img src="docs/assets/shop-light-390.png" alt="Shop screen on a phone with the bottom bar" width="200"> | <img src="docs/assets/catalog-light-390.png" alt="Catalog on a phone" width="200"> | <img src="docs/assets/order-dark-390.png" alt="Order drawer on a phone, dark theme" width="200"> | <img src="docs/assets/editor-light-390.png" alt="Product card editor on a phone" width="200"> |
+
+## Architecture
+
+```text
+Browser (admin shell, TypeScript)
+   |  HTTPS, session cookie
+   v
+admin-bff (Rust, PostgreSQL)           staff, sessions, drafts, journals
+   |  signed HTTP, ua-sig-v2
+   v
+Site adapter (your service)            applies its own permission table
+   |
+   v
+Your database
+```
+
+| Part | Where | What it does |
+| --- | --- | --- |
+| Admin shell | `packages/shell` | The browser interface in TypeScript. The article editor is built on Lexical. |
+| Admin server | `crates/admin-bff` | Staff sign-in, sessions, drafts, journals. Signs every call to the adapter. |
+| Protocol | `protocol/`, `crates/adapter-protocol` | OpenAPI 1.7.0, JSON Schemas, signature test vectors. |
+| Reference adapters | `crates/site-rust`, `fixtures/site-node` | PostgreSQL and JSON-file adapters. `crates/conformance` runs the same scenarios against both. |
+| Media and fonts | `crates/admin-media-sanitizer`, `crates/admin-font-intake` | Uploads are sanitized and font files are checked in separate processes. |
+
+## Connect your site
 
 1. Read [docs/adapters.md](docs/adapters.md). It describes the manifest, the signing scheme, and every module route.
 2. Start from `fixtures/site-node` (TypeScript, pages only) or `crates/site-rust` (all modules).
 3. Point the admin at your adapter with `UA_ADAPTER_URL` and `UA_SITE_ORIGIN`. Production accepts `https` adapters on public addresses only.
 
-`crates/conformance` runs the same HTTP scenarios against both reference adapters. It needs a PostgreSQL database in `DATABASE_URL`:
+The conformance suite needs Rust (installed from `rust-toolchain.toml`), Node.js 22 with pnpm 10, the `woff2` package, and a PostgreSQL 16 server you may create databases in:
 
 ```bash
+pnpm install --frozen-lockfile
+export DATABASE_URL=postgres://postgres:postgres@127.0.0.1:5432/postgres
 cargo test -p conformance --test suite -- --test-threads=1
 ```
 
@@ -76,30 +116,31 @@ For production, build the release binary and run it behind a TLS reverse proxy. 
 
 | Feature | Status | Notes |
 | --- | --- | --- |
-| Adapter protocol, OpenAPI 1.7.0 | Available | Signed requests (`ua-sig-v2`), replay protection, idempotency keys. Reference adapters: `crates/site-rust` (PostgreSQL) and `fixtures/site-node` (JSON files). |
-| Staff sign-in: password + TOTP, passkeys | Available | Production profile. Includes recovery codes and a repeat check before sensitive actions. The demo uses a one-time code instead. |
+| Adapter protocol, OpenAPI 1.7.0 | Available | Signed requests (`ua-sig-v2`), replay protection, idempotency keys. |
+| Staff sign-in: password + TOTP, passkeys | Available | Recovery codes and a repeat check before sensitive actions. The demo uses a one-time code instead. |
 | OAuth sign-in (Yandex, Google) | Available | Optional. Configure none, one, or both. |
-| Staff accounts and roles | Available | Owner, administrator, manager, editor, viewer. Add and remove logins in the Staff screen. |
-| Products | Available | Fields come from the adapter. Drafts with a before/after preview, publish, rollback, and detection of changes made outside the admin. Technical fields need a source, and price edits need a separate permission. |
-| Orders | Available | List with search and filters. The order opens in a drawer with a status rail (New, In progress, Invoiced, Ready for pickup, Delivered) and one next-step button. Status change refuses a stale update. Assignee, lines, messages, cancel, order journal. |
-| Pages and articles | Available | Page list, draft, publish, archive. Article editor built on Lexical. |
-| Media | Available | Uploads are sanitized in a separate process. Crops (`thumb`, `content`, `hero`). Archive is refused while a file is in use. |
-| Visual product card editor | Available | Live preview of the product page, publish and rollback. |
+| Staff accounts and roles | Available | Owner, administrator, manager, editor, viewer. |
+| Products | Available | Fields come from the adapter. Drafts with a before/after preview, publish, rollback, and detection of changes made outside the admin. Price edits need a separate permission. |
+| Orders | Available | Search and filters. The order opens in a drawer with a status rail (New, In progress, Invoiced, Ready for pickup, Delivered) and one next-step button. A stale status change is refused. Assignee, lines, messages, cancel, journal. |
+| Pages and articles | Available | Draft, publish, archive. Article editor built on Lexical. |
+| Media | Available | Uploads are sanitized in a separate process. Crops (`thumb`, `content`, `full`). A file in use cannot be archived. |
+| Visual product card editor | Available | Live preview of the product page, layout inspector, publish and rollback. |
 | Design tokens, templates, fonts | Available | Font files are checked on upload. Site speed budget view. |
-| Review moderation | Available | Queue of items with approve, reject and hide decisions. |
-| English and Russian interface | Available | Language switch in the header. The page reloads when you switch. |
-| Storefront-style navigation | Available | Top navigation (Shop, Catalog, Orders with the new count, Pages, Editor), a Menu drawer with every section, a shop home with waiting orders, catalog facts and collections, and the catalog as poster cards with a passport. |
-| Find or do palette (`Ctrl+K`) | Available | Products, orders, pages, settings and the actions of the current screen. Keyboard only works: arrows, Home, End, Enter, Esc. |
-| Phone bottom bar | Available | Under 768 px: search and the primary action of the screen (for example Open order, or Publish with Roll back in the editor). |
-| Light and dark theme on CSS tokens | Available | `packages/shell/src/theme/tokens.css`. System, light or dark from the header. One accent colour from `UA_ACCENT` or the adapter's `store.json`. |
+| Review moderation | Available | Queue with approve, reject and hide decisions. |
+| Find or do palette (`Ctrl+K`) | Available | Products, orders, pages, settings and the actions of the current screen. Works from the keyboard. |
 | Audit trail | Partial | The server records audit rows for sign-in, permission denials and writes. There is no audit log screen yet. Products and orders have their own journals. |
-| Inventory with a movement journal | Planned | |
-| CSV import and export with a dry run | Planned | |
-| Saved list views, one shared list component | Planned | |
-| Permission groups and an audit log screen | Planned | |
-| WCAG 2.2 AA pass | Planned | |
-| AI Assist on the Grok API | Planned | Optional, off by default, your own `XAI_API_KEY`. |
-| Webhooks | Planned | |
+
+## Roadmap
+
+None of these is in the code today. They will be tracked as GitHub milestones.
+
+- [ ] Inventory with a movement journal
+- [ ] CSV import and export with a dry run
+- [ ] Saved list views, one shared list component
+- [ ] Permission groups and an audit log screen
+- [ ] WCAG 2.2 AA pass
+- [ ] Webhooks
+- [ ] Optional AI Assist, off by default, with your own API key
 
 ## Security model
 
@@ -110,25 +151,17 @@ For production, build the release binary and run it behind a TLS reverse proxy. 
 - A release build contains no demo login. The production profile refuses to start until staff sign-in is configured. CI checks both (`scripts/check-release-symbols.sh`).
 - Audit rows do not store request bodies, cookies, signatures or keys.
 
-**No independent security audit has been done.** The checks above are the project's own tests. Read [docs/trust-model.md](docs/trust-model.md) for the full model and [SECURITY.md](SECURITY.md) to report a vulnerability.
+**No independent security audit has been done.** The checks above are the project's own tests. Read [docs/trust-model.md](docs/trust-model.md) for the full model. To report a vulnerability, follow [SECURITY.md](SECURITY.md).
 
 ## Built with Grok
 
-<!-- TODO: awaiting owner confirmation. Name the parts that were built with Grok Build or Grok Bot, and how. List only what the commit history or the agent logs can show. Do not add numbers. -->
-
 The code base was written with AI coding agents. The instructions the agents work from are in [AGENTS.md](AGENTS.md).
-
-## Roadmap
-
-The Planned rows in the feature table are the roadmap. None of them is in the code today. They will be tracked as GitHub milestones.
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md). Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+Bug reports, fixes and new adapters are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first. Changes are listed in [CHANGELOG.md](CHANGELOG.md). Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## License
-
-SPDX-License-Identifier: Apache-2.0
 
 Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 

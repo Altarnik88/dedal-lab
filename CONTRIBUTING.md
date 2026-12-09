@@ -19,7 +19,7 @@ You need:
 | --- | --- | --- |
 | Rust | 1.99.1 | `rust-toolchain.toml`. rustup installs it on the first `cargo` call. |
 | Node.js | 22 | The version CI uses. |
-| pnpm | 10.33.4 | `pnpm/action-setup` in CI uses this version. |
+| pnpm | 10.34.6 | `pnpm/action-setup` in CI uses this version. |
 | PostgreSQL | 16 | CI runs `postgres:16`. The Rust tests and the conformance suite need a database. |
 | `woff2` | any | Font tests decode WOFF2 with `/usr/bin/woff2_decompress`. On Debian and Ubuntu: `sudo apt-get install woff2`. Set `UA_WOFF2_DECOMPRESS` to use another path. |
 

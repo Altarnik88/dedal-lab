@@ -2,9 +2,15 @@
 
 All notable changes to this project are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project aims to follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.1.0] - Unreleased
+## [Unreleased]
 
-The first release. It has not been tagged yet.
+### Changed
+
+- README and README.ru rewritten with an architecture overview, a roadmap and fresh screenshots (`docs/assets/`). The media crop presets are named `thumb`, `content` and `full`, as in the code.
+
+## [0.1.0] - 2026-12-08
+
+The first release, tagged v0.1.0.
 
 ### Added
 
@@ -54,3 +60,4 @@ The first release. It has not been tagged yet.
 - The protocol keeps the field names `gas` and `label_ru` for compatibility with protocol 1.6. `gas` holds the product category.
 
 [0.1.0]: https://github.com/Altarnik88/dedal-lab/commits/main
+[Unreleased]: https://github.com/Altarnik88/dedal-lab/compare/v0.1.0...HEAD
